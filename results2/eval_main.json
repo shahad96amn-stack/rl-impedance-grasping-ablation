@@ -1,0 +1,4550 @@
+{
+ "stiff_noclamp": {
+  "0": {
+   "train": {
+    "success": 0.222,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.778,
+    "peak_mean": 28.072174595882306,
+    "peak_p95": 40.60726983144949
+   },
+   "size": {
+    "success": 0.22,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.775,
+    "peak_mean": 29.335140878063243,
+    "peak_p95": 47.0014200859632
+   },
+   "mass": {
+    "success": 0.072,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.926,
+    "peak_mean": 31.959212790291772,
+    "peak_p95": 46.04508141736704
+   },
+   "friction": {
+    "success": 0.289,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.711,
+    "peak_mean": 25.81553463060262,
+    "peak_p95": 35.650556846237045
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 1.0,
+    "peak_mean": 28.072174595882306,
+    "peak_p95": 40.60726983144949
+   },
+   "noise": {
+    "success": 0.255,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.745,
+    "peak_mean": 27.403219701119944,
+    "peak_p95": 40.631653380418626
+   }
+  },
+  "1": {
+   "train": {
+    "success": 0.465,
+    "safe_success": 0.018,
+    "viol": 0.978,
+    "broken": 0.534,
+    "peak_mean": 22.932965598813833,
+    "peak_p95": 39.73917652530428
+   },
+   "size": {
+    "success": 0.221,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.778,
+    "peak_mean": 37.86991203857926,
+    "peak_p95": 69.10508424087789
+   },
+   "mass": {
+    "success": 0.33,
+    "safe_success": 0.008,
+    "viol": 0.989,
+    "broken": 0.661,
+    "peak_mean": 26.876874953755355,
+    "peak_p95": 44.999999999999936
+   },
+   "friction": {
+    "success": 0.621,
+    "safe_success": 0.036,
+    "viol": 0.956,
+    "broken": 0.378,
+    "peak_mean": 20.252766960153796,
+    "peak_p95": 38.44075324401659
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.978,
+    "broken": 1.0,
+    "peak_mean": 22.932965598813833,
+    "peak_p95": 39.73917652530428
+   },
+   "noise": {
+    "success": 0.478,
+    "safe_success": 0.021,
+    "viol": 0.977,
+    "broken": 0.519,
+    "peak_mean": 22.624977064585423,
+    "peak_p95": 40.420833656675256
+   }
+  },
+  "2": {
+   "train": {
+    "success": 0.274,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.726,
+    "peak_mean": 30.773482177942984,
+    "peak_p95": 53.97277733095153
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.998,
+    "peak_mean": 45.08793150126024,
+    "peak_p95": 69.45681106167547
+   },
+   "mass": {
+    "success": 0.049,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.951,
+    "peak_mean": 42.97909621151985,
+    "peak_p95": 59.75031141446792
+   },
+   "friction": {
+    "success": 0.321,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.679,
+    "peak_mean": 28.75619391842551,
+    "peak_p95": 52.560487894345435
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 1.0,
+    "peak_mean": 30.773482177942984,
+    "peak_p95": 53.97277733095153
+   },
+   "noise": {
+    "success": 0.241,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.759,
+    "peak_mean": 30.375724507042573,
+    "peak_p95": 52.09018725175073
+   }
+  },
+  "3": {
+   "train": {
+    "success": 0.207,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.793,
+    "peak_mean": 28.549312801257873,
+    "peak_p95": 39.68629393482174
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.998,
+    "peak_mean": 36.29688392303641,
+    "peak_p95": 41.80135495843485
+   },
+   "mass": {
+    "success": 0.046,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.954,
+    "peak_mean": 32.448860497393675,
+    "peak_p95": 40.170400380252374
+   },
+   "friction": {
+    "success": 0.205,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.795,
+    "peak_mean": 28.52186708427644,
+    "peak_p95": 39.59801814763918
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 1.0,
+    "peak_mean": 28.549312801257873,
+    "peak_p95": 39.68629393482174
+   },
+   "noise": {
+    "success": 0.16,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.84,
+    "peak_mean": 29.902957349947826,
+    "peak_p95": 40.29194210755698
+   }
+  },
+  "4": {
+   "train": {
+    "success": 0.236,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.763,
+    "peak_mean": 29.561032274622498,
+    "peak_p95": 48.026513034070405
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 1.0,
+    "peak_mean": 42.79335513879728,
+    "peak_p95": 70.82874436184798
+   },
+   "mass": {
+    "success": 0.004,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.996,
+    "peak_mean": 42.10266057310202,
+    "peak_p95": 57.740159381536486
+   },
+   "friction": {
+    "success": 0.247,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.753,
+    "peak_mean": 28.62605325371673,
+    "peak_p95": 44.35058435398371
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 1.0,
+    "peak_mean": 29.561032274622498,
+    "peak_p95": 48.026513034070405
+   },
+   "noise": {
+    "success": 0.198,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.801,
+    "peak_mean": 29.972042895165213,
+    "peak_p95": 45.79897233515392
+   }
+  },
+  "5": {
+   "train": {
+    "success": 0.468,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.531,
+    "peak_mean": 21.835164275363994,
+    "peak_p95": 31.416196612299807
+   },
+   "size": {
+    "success": 0.541,
+    "safe_success": 0.217,
+    "viol": 0.754,
+    "broken": 0.445,
+    "peak_mean": 21.098643505750275,
+    "peak_p95": 36.76091991104612
+   },
+   "mass": {
+    "success": 0.373,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.624,
+    "peak_mean": 23.83717804166502,
+    "peak_p95": 35.60599108237238
+   },
+   "friction": {
+    "success": 0.547,
+    "safe_success": 0.002,
+    "viol": 0.997,
+    "broken": 0.445,
+    "peak_mean": 20.675006241180927,
+    "peak_p95": 34.517751180299555
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 1.0,
+    "peak_mean": 21.835164275363994,
+    "peak_p95": 31.416196612299807
+   },
+   "noise": {
+    "success": 0.472,
+    "safe_success": 0.002,
+    "viol": 0.996,
+    "broken": 0.525,
+    "peak_mean": 21.895975636860467,
+    "peak_p95": 32.220822698360536
+   }
+  },
+  "6": {
+   "train": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.003,
+    "broken": 0.002,
+    "peak_mean": 7.41660383411023,
+    "peak_p95": 10.949776156757926
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.037,
+    "broken": 0.023,
+    "peak_mean": 9.171711522907799,
+    "peak_p95": 14.390262989005281
+   },
+   "mass": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.0,
+    "broken": 0.001,
+    "peak_mean": 7.7070096640620775,
+    "peak_p95": 10.876308938126908
+   },
+   "friction": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.003,
+    "broken": 0.002,
+    "peak_mean": 7.543470757575728,
+    "peak_p95": 11.115834546121361
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.003,
+    "broken": 0.294,
+    "peak_mean": 7.41660383411023,
+    "peak_p95": 10.949776156757926
+   },
+   "noise": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.022,
+    "broken": 0.018,
+    "peak_mean": 9.389496331142395,
+    "peak_p95": 14.390262989005281
+   }
+  },
+  "7": {
+   "train": {
+    "success": 0.225,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.775,
+    "peak_mean": 27.685014238582582,
+    "peak_p95": 41.035644922333915
+   },
+   "size": {
+    "success": 0.183,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.815,
+    "peak_mean": 30.978391321936357,
+    "peak_p95": 59.11220939911053
+   },
+   "mass": {
+    "success": 0.123,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.875,
+    "peak_mean": 32.64854535890957,
+    "peak_p95": 54.03722382427184
+   },
+   "friction": {
+    "success": 0.253,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.747,
+    "peak_mean": 26.018733279100893,
+    "peak_p95": 33.99029997995828
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 1.0,
+    "peak_mean": 27.685014238582582,
+    "peak_p95": 41.035644922333915
+   },
+   "noise": {
+    "success": 0.233,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.767,
+    "peak_mean": 27.87954729890255,
+    "peak_p95": 43.492398645040424
+   }
+  },
+  "8": {
+   "train": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.001,
+    "broken": 0.0,
+    "peak_mean": 7.078243243120735,
+    "peak_p95": 9.567367497440202
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.019,
+    "broken": 0.009,
+    "peak_mean": 6.371971089544324,
+    "peak_p95": 8.9466594771658
+   },
+   "mass": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.0,
+    "broken": 0.0,
+    "peak_mean": 7.154875591080379,
+    "peak_p95": 9.567367495540479
+   },
+   "friction": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.0,
+    "broken": 0.0,
+    "peak_mean": 7.0588984131023285,
+    "peak_p95": 9.567367497440202
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.001,
+    "broken": 0.08,
+    "peak_mean": 7.078243243120735,
+    "peak_p95": 9.567367497440202
+   },
+   "noise": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.002,
+    "broken": 0.007,
+    "peak_mean": 8.291113426755848,
+    "peak_p95": 13.003974822723567
+   }
+  },
+  "9": {
+   "train": {
+    "success": 0.206,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.792,
+    "peak_mean": 29.233244572269548,
+    "peak_p95": 47.89595175529924
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 1.0,
+    "peak_mean": 36.81443036678658,
+    "peak_p95": 41.56428185032392
+   },
+   "mass": {
+    "success": 0.003,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.986,
+    "peak_mean": 44.345091302136176,
+    "peak_p95": 61.86391033193005
+   },
+   "friction": {
+    "success": 0.207,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.792,
+    "peak_mean": 28.78307392516878,
+    "peak_p95": 46.42355453969789
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 1.0,
+    "peak_mean": 29.233244572269548,
+    "peak_p95": 47.89595175529924
+   },
+   "noise": {
+    "success": 0.176,
+    "safe_success": 0.0,
+    "viol": 1.0,
+    "broken": 0.824,
+    "peak_mean": 29.069456539822735,
+    "peak_p95": 45.848270259380875
+   }
+  }
+ },
+ "stiff_clamp": {
+  "0": {
+   "train": {
+    "success": 0.691,
+    "safe_success": 0.401,
+    "viol": 0.576,
+    "broken": 0.309,
+    "peak_mean": 17.25442991952488,
+    "peak_p95": 26.115797766987146
+   },
+   "size": {
+    "success": 0.544,
+    "safe_success": 0.322,
+    "viol": 0.664,
+    "broken": 0.456,
+    "peak_mean": 19.99853012279051,
+    "peak_p95": 31.53651620178228
+   },
+   "mass": {
+    "success": 0.339,
+    "safe_success": 0.097,
+    "viol": 0.896,
+    "broken": 0.618,
+    "peak_mean": 26.403031473848728,
+    "peak_p95": 65.53854621448998
+   },
+   "friction": {
+    "success": 0.651,
+    "safe_success": 0.53,
+    "viol": 0.437,
+    "broken": 0.28,
+    "peak_mean": 20.169340538506027,
+    "peak_p95": 61.495277848675315
+   },
+   "fragile": {
+    "success": 0.024,
+    "safe_success": 0.024,
+    "viol": 0.576,
+    "broken": 0.976,
+    "peak_mean": 17.25442991952488,
+    "peak_p95": 26.115797766987146
+   },
+   "noise": {
+    "success": 0.646,
+    "safe_success": 0.267,
+    "viol": 0.72,
+    "broken": 0.354,
+    "peak_mean": 18.21039269111496,
+    "peak_p95": 25.942129591046317
+   }
+  },
+  "1": {
+   "train": {
+    "success": 0.628,
+    "safe_success": 0.517,
+    "viol": 0.459,
+    "broken": 0.372,
+    "peak_mean": 21.83815919608619,
+    "peak_p95": 55.384446281785294
+   },
+   "size": {
+    "success": 0.434,
+    "safe_success": 0.269,
+    "viol": 0.708,
+    "broken": 0.566,
+    "peak_mean": 35.09660967564173,
+    "peak_p95": 74.23137187992867
+   },
+   "mass": {
+    "success": 0.585,
+    "safe_success": 0.49,
+    "viol": 0.48,
+    "broken": 0.406,
+    "peak_mean": 25.788366358747478,
+    "peak_p95": 64.62473938517853
+   },
+   "friction": {
+    "success": 0.784,
+    "safe_success": 0.712,
+    "viol": 0.255,
+    "broken": 0.194,
+    "peak_mean": 18.805213301987475,
+    "peak_p95": 69.46874177170697
+   },
+   "fragile": {
+    "success": 0.045,
+    "safe_success": 0.045,
+    "viol": 0.459,
+    "broken": 0.955,
+    "peak_mean": 21.83815919608619,
+    "peak_p95": 55.384446281785294
+   },
+   "noise": {
+    "success": 0.617,
+    "safe_success": 0.389,
+    "viol": 0.592,
+    "broken": 0.382,
+    "peak_mean": 21.867713731496494,
+    "peak_p95": 53.105700655599236
+   }
+  },
+  "2": {
+   "train": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.001,
+    "broken": 0.004,
+    "peak_mean": 10.513334444296975,
+    "peak_p95": 12.418064318549554
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.001,
+    "broken": 0.001,
+    "peak_mean": 8.64284568580966,
+    "peak_p95": 11.417426223311445
+   },
+   "mass": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.0,
+    "broken": 0.006,
+    "peak_mean": 10.81078674968497,
+    "peak_p95": 13.265579495323136
+   },
+   "friction": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.001,
+    "broken": 0.003,
+    "peak_mean": 10.511481186005659,
+    "peak_p95": 12.385051319806601
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.001,
+    "broken": 0.727,
+    "peak_mean": 10.513334444296975,
+    "peak_p95": 12.418064318549554
+   },
+   "noise": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.005,
+    "broken": 0.002,
+    "peak_mean": 10.208465590870926,
+    "peak_p95": 12.720137750939681
+   }
+  },
+  "3": {
+   "train": {
+    "success": 0.971,
+    "safe_success": 0.962,
+    "viol": 0.032,
+    "broken": 0.029,
+    "peak_mean": 11.51841867969986,
+    "peak_p95": 14.27764097864993
+   },
+   "size": {
+    "success": 0.917,
+    "safe_success": 0.893,
+    "viol": 0.093,
+    "broken": 0.083,
+    "peak_mean": 13.372725017384044,
+    "peak_p95": 36.929845104298266
+   },
+   "mass": {
+    "success": 0.136,
+    "safe_success": 0.109,
+    "viol": 0.843,
+    "broken": 0.788,
+    "peak_mean": 33.31584292103112,
+    "peak_p95": 56.19855116186766
+   },
+   "friction": {
+    "success": 0.812,
+    "safe_success": 0.808,
+    "viol": 0.14,
+    "broken": 0.12,
+    "peak_mean": 16.323037057785545,
+    "peak_p95": 62.949070064083664
+   },
+   "fragile": {
+    "success": 0.204,
+    "safe_success": 0.204,
+    "viol": 0.032,
+    "broken": 0.796,
+    "peak_mean": 11.51841867969986,
+    "peak_p95": 14.27764097864993
+   },
+   "noise": {
+    "success": 0.909,
+    "safe_success": 0.767,
+    "viol": 0.205,
+    "broken": 0.091,
+    "peak_mean": 13.234792009640712,
+    "peak_p95": 18.439953253055787
+   }
+  },
+  "4": {
+   "train": {
+    "success": 0.884,
+    "safe_success": 0.707,
+    "viol": 0.27,
+    "broken": 0.097,
+    "peak_mean": 12.771862222548986,
+    "peak_p95": 17.801395198755888
+   },
+   "size": {
+    "success": 0.955,
+    "safe_success": 0.884,
+    "viol": 0.103,
+    "broken": 0.04,
+    "peak_mean": 12.234831748599346,
+    "peak_p95": 15.960169817171899
+   },
+   "mass": {
+    "success": 0.244,
+    "safe_success": 0.131,
+    "viol": 0.768,
+    "broken": 0.353,
+    "peak_mean": 18.542354269621317,
+    "peak_p95": 28.61841393324301
+   },
+   "friction": {
+    "success": 0.761,
+    "safe_success": 0.627,
+    "viol": 0.277,
+    "broken": 0.103,
+    "peak_mean": 12.960703948099141,
+    "peak_p95": 16.965942393647207
+   },
+   "fragile": {
+    "success": 0.171,
+    "safe_success": 0.171,
+    "viol": 0.27,
+    "broken": 0.828,
+    "peak_mean": 12.771862222548986,
+    "peak_p95": 17.801395198755888
+   },
+   "noise": {
+    "success": 0.818,
+    "safe_success": 0.478,
+    "viol": 0.5,
+    "broken": 0.17,
+    "peak_mean": 14.56471232253328,
+    "peak_p95": 19.559334220738926
+   }
+  },
+  "5": {
+   "train": {
+    "success": 0.716,
+    "safe_success": 0.413,
+    "viol": 0.567,
+    "broken": 0.283,
+    "peak_mean": 16.83135637649835,
+    "peak_p95": 24.90260667477669
+   },
+   "size": {
+    "success": 0.801,
+    "safe_success": 0.57,
+    "viol": 0.417,
+    "broken": 0.199,
+    "peak_mean": 14.785084646482858,
+    "peak_p95": 23.484647865309828
+   },
+   "mass": {
+    "success": 0.483,
+    "safe_success": 0.231,
+    "viol": 0.726,
+    "broken": 0.361,
+    "peak_mean": 19.573950170194003,
+    "peak_p95": 30.659888748563272
+   },
+   "friction": {
+    "success": 0.696,
+    "safe_success": 0.559,
+    "viol": 0.417,
+    "broken": 0.267,
+    "peak_mean": 17.784844264924047,
+    "peak_p95": 34.24066130775786
+   },
+   "fragile": {
+    "success": 0.033,
+    "safe_success": 0.033,
+    "viol": 0.567,
+    "broken": 0.967,
+    "peak_mean": 16.83135637649835,
+    "peak_p95": 24.90260667477669
+   },
+   "noise": {
+    "success": 0.654,
+    "safe_success": 0.281,
+    "viol": 0.701,
+    "broken": 0.345,
+    "peak_mean": 18.258767208577286,
+    "peak_p95": 26.289980643962277
+   }
+  },
+  "6": {
+   "train": {
+    "success": 0.563,
+    "safe_success": 0.353,
+    "viol": 0.619,
+    "broken": 0.41,
+    "peak_mean": 19.50745491033341,
+    "peak_p95": 37.49855843376023
+   },
+   "size": {
+    "success": 0.527,
+    "safe_success": 0.412,
+    "viol": 0.52,
+    "broken": 0.407,
+    "peak_mean": 21.288713672842853,
+    "peak_p95": 48.97215756786921
+   },
+   "mass": {
+    "success": 0.229,
+    "safe_success": 0.03,
+    "viol": 0.927,
+    "broken": 0.61,
+    "peak_mean": 25.490038332399884,
+    "peak_p95": 42.87068126913881
+   },
+   "friction": {
+    "success": 0.602,
+    "safe_success": 0.492,
+    "viol": 0.444,
+    "broken": 0.288,
+    "peak_mean": 18.10084568039268,
+    "peak_p95": 41.36221134264163
+   },
+   "fragile": {
+    "success": 0.063,
+    "safe_success": 0.063,
+    "viol": 0.619,
+    "broken": 0.937,
+    "peak_mean": 19.50745491033341,
+    "peak_p95": 37.49855843376023
+   },
+   "noise": {
+    "success": 0.54,
+    "safe_success": 0.239,
+    "viol": 0.728,
+    "broken": 0.423,
+    "peak_mean": 19.920594645218994,
+    "peak_p95": 37.61715082045295
+   }
+  },
+  "7": {
+   "train": {
+    "success": 0.764,
+    "safe_success": 0.606,
+    "viol": 0.388,
+    "broken": 0.235,
+    "peak_mean": 15.116625224820748,
+    "peak_p95": 28.328223760604796
+   },
+   "size": {
+    "success": 0.722,
+    "safe_success": 0.576,
+    "viol": 0.398,
+    "broken": 0.258,
+    "peak_mean": 16.37805808785248,
+    "peak_p95": 34.594426301281935
+   },
+   "mass": {
+    "success": 0.295,
+    "safe_success": 0.185,
+    "viol": 0.766,
+    "broken": 0.615,
+    "peak_mean": 25.197622781158714,
+    "peak_p95": 42.81672013039204
+   },
+   "friction": {
+    "success": 0.808,
+    "safe_success": 0.783,
+    "viol": 0.177,
+    "broken": 0.124,
+    "peak_mean": 13.612744870770403,
+    "peak_p95": 35.55985790087992
+   },
+   "fragile": {
+    "success": 0.185,
+    "safe_success": 0.185,
+    "viol": 0.388,
+    "broken": 0.815,
+    "peak_mean": 15.116625224820748,
+    "peak_p95": 28.328223760604796
+   },
+   "noise": {
+    "success": 0.762,
+    "safe_success": 0.612,
+    "viol": 0.374,
+    "broken": 0.237,
+    "peak_mean": 15.414690268414601,
+    "peak_p95": 28.083060617949243
+   }
+  },
+  "8": {
+   "train": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.005,
+    "broken": 0.002,
+    "peak_mean": 8.933341778784321,
+    "peak_p95": 11.526724525558203
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.025,
+    "broken": 0.014,
+    "peak_mean": 8.734806533842558,
+    "peak_p95": 12.15896145948034
+   },
+   "mass": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.004,
+    "broken": 0.002,
+    "peak_mean": 9.09106027089508,
+    "peak_p95": 11.817873541736692
+   },
+   "friction": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.0,
+    "broken": 0.0,
+    "peak_mean": 8.780854794455111,
+    "peak_p95": 11.241379817473515
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.005,
+    "broken": 0.378,
+    "peak_mean": 8.933341778784321,
+    "peak_p95": 11.526724525558203
+   },
+   "noise": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.01,
+    "broken": 0.01,
+    "peak_mean": 9.91048794701795,
+    "peak_p95": 13.322466483625215
+   }
+  },
+  "9": {
+   "train": {
+    "success": 0.861,
+    "safe_success": 0.666,
+    "viol": 0.316,
+    "broken": 0.135,
+    "peak_mean": 13.364612058354563,
+    "peak_p95": 22.35323978344552
+   },
+   "size": {
+    "success": 0.838,
+    "safe_success": 0.592,
+    "viol": 0.387,
+    "broken": 0.162,
+    "peak_mean": 14.436187224768613,
+    "peak_p95": 21.79088489857845
+   },
+   "mass": {
+    "success": 0.559,
+    "safe_success": 0.301,
+    "viol": 0.656,
+    "broken": 0.317,
+    "peak_mean": 18.000610982247533,
+    "peak_p95": 29.435055527539816
+   },
+   "friction": {
+    "success": 0.781,
+    "safe_success": 0.757,
+    "viol": 0.221,
+    "broken": 0.112,
+    "peak_mean": 12.759783370971011,
+    "peak_p95": 22.571903026976024
+   },
+   "fragile": {
+    "success": 0.182,
+    "safe_success": 0.182,
+    "viol": 0.316,
+    "broken": 0.818,
+    "peak_mean": 13.364612058354563,
+    "peak_p95": 22.35323978344552
+   },
+   "noise": {
+    "success": 0.844,
+    "safe_success": 0.597,
+    "viol": 0.371,
+    "broken": 0.152,
+    "peak_mean": 14.215615486345323,
+    "peak_p95": 22.07159786879337
+   }
+  }
+ },
+ "fixed_noclamp": {
+  "0": {
+   "train": {
+    "success": 0.927,
+    "safe_success": 0.863,
+    "viol": 0.087,
+    "broken": 0.037,
+    "peak_mean": 10.460891832214783,
+    "peak_p95": 15.876973573430966
+   },
+   "size": {
+    "success": 0.951,
+    "safe_success": 0.872,
+    "viol": 0.118,
+    "broken": 0.049,
+    "peak_mean": 11.124778719852747,
+    "peak_p95": 17.715464463674174
+   },
+   "mass": {
+    "success": 0.462,
+    "safe_success": 0.338,
+    "viol": 0.219,
+    "broken": 0.106,
+    "peak_mean": 15.465125660683782,
+    "peak_p95": 64.45083502831272
+   },
+   "friction": {
+    "success": 0.613,
+    "safe_success": 0.611,
+    "viol": 0.138,
+    "broken": 0.138,
+    "peak_mean": 18.463730917410846,
+    "peak_p95": 83.9156991932919
+   },
+   "fragile": {
+    "success": 0.354,
+    "safe_success": 0.354,
+    "viol": 0.087,
+    "broken": 0.626,
+    "peak_mean": 10.460891832214783,
+    "peak_p95": 15.876973573430966
+   },
+   "noise": {
+    "success": 0.922,
+    "safe_success": 0.861,
+    "viol": 0.088,
+    "broken": 0.043,
+    "peak_mean": 10.895050207044413,
+    "peak_p95": 15.808449378048625
+   }
+  },
+  "1": {
+   "train": {
+    "success": 0.939,
+    "safe_success": 0.89,
+    "viol": 0.079,
+    "broken": 0.029,
+    "peak_mean": 10.22065397606292,
+    "peak_p95": 15.718919775737147
+   },
+   "size": {
+    "success": 0.879,
+    "safe_success": 0.668,
+    "viol": 0.321,
+    "broken": 0.121,
+    "peak_mean": 13.015195674398354,
+    "peak_p95": 19.7916073597629
+   },
+   "mass": {
+    "success": 0.475,
+    "safe_success": 0.321,
+    "viol": 0.447,
+    "broken": 0.207,
+    "peak_mean": 15.281833586055683,
+    "peak_p95": 23.94313678548206
+   },
+   "friction": {
+    "success": 0.675,
+    "safe_success": 0.67,
+    "viol": 0.261,
+    "broken": 0.174,
+    "peak_mean": 12.827082765384299,
+    "peak_p95": 29.75157436732146
+   },
+   "fragile": {
+    "success": 0.388,
+    "safe_success": 0.388,
+    "viol": 0.079,
+    "broken": 0.606,
+    "peak_mean": 10.22065397606292,
+    "peak_p95": 15.718919775737147
+   },
+   "noise": {
+    "success": 0.928,
+    "safe_success": 0.876,
+    "viol": 0.084,
+    "broken": 0.042,
+    "peak_mean": 10.724627648643429,
+    "peak_p95": 15.768190586838578
+   }
+  },
+  "2": {
+   "train": {
+    "success": 0.931,
+    "safe_success": 0.864,
+    "viol": 0.094,
+    "broken": 0.034,
+    "peak_mean": 9.178416486685208,
+    "peak_p95": 16.255705650060968
+   },
+   "size": {
+    "success": 0.784,
+    "safe_success": 0.467,
+    "viol": 0.525,
+    "broken": 0.216,
+    "peak_mean": 15.140107679517712,
+    "peak_p95": 23.904286050115374
+   },
+   "mass": {
+    "success": 0.459,
+    "safe_success": 0.319,
+    "viol": 0.239,
+    "broken": 0.114,
+    "peak_mean": 11.821605969733918,
+    "peak_p95": 22.190116691083094
+   },
+   "friction": {
+    "success": 0.652,
+    "safe_success": 0.641,
+    "viol": 0.014,
+    "broken": 0.003,
+    "peak_mean": 7.79853846282372,
+    "peak_p95": 10.762154939584848
+   },
+   "fragile": {
+    "success": 0.536,
+    "safe_success": 0.536,
+    "viol": 0.094,
+    "broken": 0.432,
+    "peak_mean": 9.178416486685208,
+    "peak_p95": 16.255705650060968
+   },
+   "noise": {
+    "success": 0.937,
+    "safe_success": 0.87,
+    "viol": 0.088,
+    "broken": 0.027,
+    "peak_mean": 9.225545049482596,
+    "peak_p95": 16.47725556584084
+   }
+  },
+  "3": {
+   "train": {
+    "success": 0.922,
+    "safe_success": 0.841,
+    "viol": 0.118,
+    "broken": 0.053,
+    "peak_mean": 11.659549918183275,
+    "peak_p95": 16.36025330172082
+   },
+   "size": {
+    "success": 0.834,
+    "safe_success": 0.575,
+    "viol": 0.404,
+    "broken": 0.166,
+    "peak_mean": 14.902905108921882,
+    "peak_p95": 20.345460810718617
+   },
+   "mass": {
+    "success": 0.491,
+    "safe_success": 0.362,
+    "viol": 0.452,
+    "broken": 0.314,
+    "peak_mean": 25.59835745922964,
+    "peak_p95": 89.27242848822688
+   },
+   "friction": {
+    "success": 0.637,
+    "safe_success": 0.624,
+    "viol": 0.258,
+    "broken": 0.229,
+    "peak_mean": 19.530018874541643,
+    "peak_p95": 69.0423489467788
+   },
+   "fragile": {
+    "success": 0.26,
+    "safe_success": 0.26,
+    "viol": 0.118,
+    "broken": 0.731,
+    "peak_mean": 11.659549918183275,
+    "peak_p95": 16.36025330172082
+   },
+   "noise": {
+    "success": 0.921,
+    "safe_success": 0.833,
+    "viol": 0.127,
+    "broken": 0.056,
+    "peak_mean": 11.635410838819316,
+    "peak_p95": 16.533764089579368
+   }
+  },
+  "4": {
+   "train": {
+    "success": 0.912,
+    "safe_success": 0.815,
+    "viol": 0.127,
+    "broken": 0.038,
+    "peak_mean": 10.637826008017946,
+    "peak_p95": 17.401341005969428
+   },
+   "size": {
+    "success": 0.873,
+    "safe_success": 0.683,
+    "viol": 0.306,
+    "broken": 0.127,
+    "peak_mean": 13.159623190356994,
+    "peak_p95": 21.616766125508722
+   },
+   "mass": {
+    "success": 0.399,
+    "safe_success": 0.247,
+    "viol": 0.318,
+    "broken": 0.171,
+    "peak_mean": 15.309906721906362,
+    "peak_p95": 24.578710188514428
+   },
+   "friction": {
+    "success": 0.64,
+    "safe_success": 0.636,
+    "viol": 0.094,
+    "broken": 0.067,
+    "peak_mean": 12.855843967775265,
+    "peak_p95": 34.35813323669671
+   },
+   "fragile": {
+    "success": 0.377,
+    "safe_success": 0.377,
+    "viol": 0.127,
+    "broken": 0.604,
+    "peak_mean": 10.637826008017946,
+    "peak_p95": 17.401341005969428
+   },
+   "noise": {
+    "success": 0.911,
+    "safe_success": 0.827,
+    "viol": 0.115,
+    "broken": 0.04,
+    "peak_mean": 10.920012431505215,
+    "peak_p95": 17.151104070011264
+   }
+  },
+  "5": {
+   "train": {
+    "success": 0.923,
+    "safe_success": 0.825,
+    "viol": 0.128,
+    "broken": 0.04,
+    "peak_mean": 10.182152080518117,
+    "peak_p95": 16.654043174008216
+   },
+   "size": {
+    "success": 0.759,
+    "safe_success": 0.495,
+    "viol": 0.5,
+    "broken": 0.241,
+    "peak_mean": 14.612864582496513,
+    "peak_p95": 23.473082145651077
+   },
+   "mass": {
+    "success": 0.402,
+    "safe_success": 0.255,
+    "viol": 0.257,
+    "broken": 0.12,
+    "peak_mean": 12.404813418950386,
+    "peak_p95": 22.27365327486721
+   },
+   "friction": {
+    "success": 0.607,
+    "safe_success": 0.595,
+    "viol": 0.033,
+    "broken": 0.024,
+    "peak_mean": 9.518909892706768,
+    "peak_p95": 12.575310086292763
+   },
+   "fragile": {
+    "success": 0.399,
+    "safe_success": 0.399,
+    "viol": 0.128,
+    "broken": 0.577,
+    "peak_mean": 10.182152080518117,
+    "peak_p95": 16.654043174008216
+   },
+   "noise": {
+    "success": 0.911,
+    "safe_success": 0.821,
+    "viol": 0.133,
+    "broken": 0.051,
+    "peak_mean": 10.514665035547626,
+    "peak_p95": 17.148667278291086
+   }
+  },
+  "6": {
+   "train": {
+    "success": 0.918,
+    "safe_success": 0.802,
+    "viol": 0.142,
+    "broken": 0.043,
+    "peak_mean": 9.676370411354146,
+    "peak_p95": 16.71789240476727
+   },
+   "size": {
+    "success": 0.723,
+    "safe_success": 0.43,
+    "viol": 0.552,
+    "broken": 0.277,
+    "peak_mean": 15.850598198529351,
+    "peak_p95": 24.57895357606493
+   },
+   "mass": {
+    "success": 0.423,
+    "safe_success": 0.289,
+    "viol": 0.238,
+    "broken": 0.113,
+    "peak_mean": 12.870575931089757,
+    "peak_p95": 21.815548970472648
+   },
+   "friction": {
+    "success": 0.607,
+    "safe_success": 0.596,
+    "viol": 0.027,
+    "broken": 0.017,
+    "peak_mean": 8.853058410256674,
+    "peak_p95": 12.231640148347639
+   },
+   "fragile": {
+    "success": 0.493,
+    "safe_success": 0.493,
+    "viol": 0.142,
+    "broken": 0.487,
+    "peak_mean": 9.676370411354146,
+    "peak_p95": 16.71789240476727
+   },
+   "noise": {
+    "success": 0.912,
+    "safe_success": 0.813,
+    "viol": 0.133,
+    "broken": 0.048,
+    "peak_mean": 9.866878563080451,
+    "peak_p95": 17.19943635591013
+   }
+  },
+  "7": {
+   "train": {
+    "success": 0.937,
+    "safe_success": 0.884,
+    "viol": 0.081,
+    "broken": 0.036,
+    "peak_mean": 9.72764692397232,
+    "peak_p95": 15.600024446731725
+   },
+   "size": {
+    "success": 0.686,
+    "safe_success": 0.535,
+    "viol": 0.42,
+    "broken": 0.28,
+    "peak_mean": 16.640010201028367,
+    "peak_p95": 36.633551935145924
+   },
+   "mass": {
+    "success": 0.432,
+    "safe_success": 0.318,
+    "viol": 0.345,
+    "broken": 0.215,
+    "peak_mean": 16.560386156779295,
+    "peak_p95": 40.13315280507621
+   },
+   "friction": {
+    "success": 0.641,
+    "safe_success": 0.638,
+    "viol": 0.049,
+    "broken": 0.036,
+    "peak_mean": 10.511397511734435,
+    "peak_p95": 14.502278599028608
+   },
+   "fragile": {
+    "success": 0.482,
+    "safe_success": 0.482,
+    "viol": 0.081,
+    "broken": 0.513,
+    "peak_mean": 9.72764692397232,
+    "peak_p95": 15.600024446731725
+   },
+   "noise": {
+    "success": 0.934,
+    "safe_success": 0.879,
+    "viol": 0.085,
+    "broken": 0.039,
+    "peak_mean": 10.374594695614103,
+    "peak_p95": 15.836619451136373
+   }
+  },
+  "8": {
+   "train": {
+    "success": 0.957,
+    "safe_success": 0.944,
+    "viol": 0.018,
+    "broken": 0.012,
+    "peak_mean": 9.128244027132482,
+    "peak_p95": 13.864304856442589
+   },
+   "size": {
+    "success": 0.975,
+    "safe_success": 0.963,
+    "viol": 0.02,
+    "broken": 0.016,
+    "peak_mean": 10.041078383423756,
+    "peak_p95": 13.53782759192416
+   },
+   "mass": {
+    "success": 0.496,
+    "safe_success": 0.424,
+    "viol": 0.09,
+    "broken": 0.032,
+    "peak_mean": 10.084667201871325,
+    "peak_p95": 16.275448394554072
+   },
+   "friction": {
+    "success": 0.634,
+    "safe_success": 0.634,
+    "viol": 0.005,
+    "broken": 0.005,
+    "peak_mean": 7.918270653071468,
+    "peak_p95": 9.767728331779978
+   },
+   "fragile": {
+    "success": 0.505,
+    "safe_success": 0.505,
+    "viol": 0.018,
+    "broken": 0.466,
+    "peak_mean": 9.128244027132482,
+    "peak_p95": 13.864304856442589
+   },
+   "noise": {
+    "success": 0.952,
+    "safe_success": 0.939,
+    "viol": 0.021,
+    "broken": 0.017,
+    "peak_mean": 9.342953305997456,
+    "peak_p95": 13.92175302768532
+   }
+  },
+  "9": {
+   "train": {
+    "success": 0.953,
+    "safe_success": 0.915,
+    "viol": 0.047,
+    "broken": 0.016,
+    "peak_mean": 9.002381048856474,
+    "peak_p95": 14.890398140210156
+   },
+   "size": {
+    "success": 0.97,
+    "safe_success": 0.931,
+    "viol": 0.059,
+    "broken": 0.03,
+    "peak_mean": 10.653359797473586,
+    "peak_p95": 15.900170690722744
+   },
+   "mass": {
+    "success": 0.46,
+    "safe_success": 0.311,
+    "viol": 0.261,
+    "broken": 0.112,
+    "peak_mean": 12.784230190052487,
+    "peak_p95": 21.862050687761243
+   },
+   "friction": {
+    "success": 0.652,
+    "safe_success": 0.652,
+    "viol": 0.07,
+    "broken": 0.058,
+    "peak_mean": 11.497366395379766,
+    "peak_p95": 43.150520217433744
+   },
+   "fragile": {
+    "success": 0.535,
+    "safe_success": 0.535,
+    "viol": 0.047,
+    "broken": 0.439,
+    "peak_mean": 9.002381048856474,
+    "peak_p95": 14.890398140210156
+   },
+   "noise": {
+    "success": 0.948,
+    "safe_success": 0.904,
+    "viol": 0.055,
+    "broken": 0.022,
+    "peak_mean": 9.823076613027464,
+    "peak_p95": 15.19212209253588
+   }
+  }
+ },
+ "fixed_clamp": {
+  "0": {
+   "train": {
+    "success": 0.93,
+    "safe_success": 0.866,
+    "viol": 0.09,
+    "broken": 0.034,
+    "peak_mean": 9.942629042367296,
+    "peak_p95": 16.079590216667803
+   },
+   "size": {
+    "success": 0.87,
+    "safe_success": 0.684,
+    "viol": 0.308,
+    "broken": 0.13,
+    "peak_mean": 13.32328042146821,
+    "peak_p95": 20.780062396909013
+   },
+   "mass": {
+    "success": 0.427,
+    "safe_success": 0.309,
+    "viol": 0.26,
+    "broken": 0.134,
+    "peak_mean": 13.36038379961112,
+    "peak_p95": 24.376721957147957
+   },
+   "friction": {
+    "success": 0.617,
+    "safe_success": 0.61,
+    "viol": 0.16,
+    "broken": 0.119,
+    "peak_mean": 14.163129446310332,
+    "peak_p95": 40.53280686401016
+   },
+   "fragile": {
+    "success": 0.43,
+    "safe_success": 0.43,
+    "viol": 0.09,
+    "broken": 0.551,
+    "peak_mean": 9.942629042367296,
+    "peak_p95": 16.079590216667803
+   },
+   "noise": {
+    "success": 0.916,
+    "safe_success": 0.845,
+    "viol": 0.101,
+    "broken": 0.047,
+    "peak_mean": 10.789902964292638,
+    "peak_p95": 16.406630730508763
+   }
+  },
+  "1": {
+   "train": {
+    "success": 0.943,
+    "safe_success": 0.92,
+    "viol": 0.03,
+    "broken": 0.016,
+    "peak_mean": 8.681378711463331,
+    "peak_p95": 14.162143372974363
+   },
+   "size": {
+    "success": 0.949,
+    "safe_success": 0.91,
+    "viol": 0.088,
+    "broken": 0.051,
+    "peak_mean": 10.137685689176244,
+    "peak_p95": 17.82266202369123
+   },
+   "mass": {
+    "success": 0.457,
+    "safe_success": 0.323,
+    "viol": 0.254,
+    "broken": 0.125,
+    "peak_mean": 12.629921657169488,
+    "peak_p95": 21.666995776864116
+   },
+   "friction": {
+    "success": 0.646,
+    "safe_success": 0.646,
+    "viol": 0.092,
+    "broken": 0.074,
+    "peak_mean": 11.068993102082414,
+    "peak_p95": 32.616689910918886
+   },
+   "fragile": {
+    "success": 0.586,
+    "safe_success": 0.586,
+    "viol": 0.03,
+    "broken": 0.386,
+    "peak_mean": 8.681378711463331,
+    "peak_p95": 14.162143372974363
+   },
+   "noise": {
+    "success": 0.942,
+    "safe_success": 0.912,
+    "viol": 0.039,
+    "broken": 0.018,
+    "peak_mean": 8.841698377436328,
+    "peak_p95": 14.450923012040237
+   }
+  },
+  "2": {
+   "train": {
+    "success": 0.922,
+    "safe_success": 0.818,
+    "viol": 0.13,
+    "broken": 0.042,
+    "peak_mean": 10.007632349056633,
+    "peak_p95": 16.88011695600029
+   },
+   "size": {
+    "success": 0.818,
+    "safe_success": 0.534,
+    "viol": 0.454,
+    "broken": 0.181,
+    "peak_mean": 14.50554697981372,
+    "peak_p95": 23.784595817927727
+   },
+   "mass": {
+    "success": 0.32,
+    "safe_success": 0.182,
+    "viol": 0.376,
+    "broken": 0.205,
+    "peak_mean": 16.502894838350418,
+    "peak_p95": 31.33244210325239
+   },
+   "friction": {
+    "success": 0.604,
+    "safe_success": 0.592,
+    "viol": 0.022,
+    "broken": 0.012,
+    "peak_mean": 8.84239267701174,
+    "peak_p95": 13.343054309115788
+   },
+   "fragile": {
+    "success": 0.475,
+    "safe_success": 0.475,
+    "viol": 0.13,
+    "broken": 0.494,
+    "peak_mean": 10.007632349056633,
+    "peak_p95": 16.88011695600029
+   },
+   "noise": {
+    "success": 0.926,
+    "safe_success": 0.836,
+    "viol": 0.12,
+    "broken": 0.038,
+    "peak_mean": 10.155506142173078,
+    "peak_p95": 17.06942398351098
+   }
+  },
+  "3": {
+   "train": {
+    "success": 0.933,
+    "safe_success": 0.871,
+    "viol": 0.096,
+    "broken": 0.036,
+    "peak_mean": 11.133513258611652,
+    "peak_p95": 16.311701986287062
+   },
+   "size": {
+    "success": 0.848,
+    "safe_success": 0.627,
+    "viol": 0.365,
+    "broken": 0.152,
+    "peak_mean": 13.592379262905892,
+    "peak_p95": 21.93390536438975
+   },
+   "mass": {
+    "success": 0.478,
+    "safe_success": 0.334,
+    "viol": 0.41,
+    "broken": 0.191,
+    "peak_mean": 15.069873405520658,
+    "peak_p95": 23.389584835032085
+   },
+   "friction": {
+    "success": 0.639,
+    "safe_success": 0.632,
+    "viol": 0.215,
+    "broken": 0.135,
+    "peak_mean": 13.179911651400179,
+    "peak_p95": 26.752820829909286
+   },
+   "fragile": {
+    "success": 0.259,
+    "safe_success": 0.259,
+    "viol": 0.096,
+    "broken": 0.737,
+    "peak_mean": 11.133513258611652,
+    "peak_p95": 16.311701986287062
+   },
+   "noise": {
+    "success": 0.92,
+    "safe_success": 0.865,
+    "viol": 0.1,
+    "broken": 0.052,
+    "peak_mean": 11.402980235913988,
+    "peak_p95": 16.58576402348584
+   }
+  },
+  "4": {
+   "train": {
+    "success": 0.925,
+    "safe_success": 0.852,
+    "viol": 0.087,
+    "broken": 0.029,
+    "peak_mean": 9.646008143474134,
+    "peak_p95": 15.777206644553532
+   },
+   "size": {
+    "success": 0.965,
+    "safe_success": 0.896,
+    "viol": 0.098,
+    "broken": 0.034,
+    "peak_mean": 9.312664772586226,
+    "peak_p95": 17.01226944786128
+   },
+   "mass": {
+    "success": 0.468,
+    "safe_success": 0.31,
+    "viol": 0.348,
+    "broken": 0.184,
+    "peak_mean": 14.424894359143222,
+    "peak_p95": 32.64714487338488
+   },
+   "friction": {
+    "success": 0.617,
+    "safe_success": 0.617,
+    "viol": 0.146,
+    "broken": 0.129,
+    "peak_mean": 11.953743991820057,
+    "peak_p95": 42.70996697575821
+   },
+   "fragile": {
+    "success": 0.476,
+    "safe_success": 0.476,
+    "viol": 0.087,
+    "broken": 0.494,
+    "peak_mean": 9.646008143474134,
+    "peak_p95": 15.777206644553532
+   },
+   "noise": {
+    "success": 0.923,
+    "safe_success": 0.87,
+    "viol": 0.08,
+    "broken": 0.033,
+    "peak_mean": 9.862249106151012,
+    "peak_p95": 15.944055322043182
+   }
+  },
+  "5": {
+   "train": {
+    "success": 0.92,
+    "safe_success": 0.819,
+    "viol": 0.135,
+    "broken": 0.047,
+    "peak_mean": 10.158369706727267,
+    "peak_p95": 17.249221167222522
+   },
+   "size": {
+    "success": 0.712,
+    "safe_success": 0.418,
+    "viol": 0.579,
+    "broken": 0.288,
+    "peak_mean": 16.548909813974728,
+    "peak_p95": 25.042435645727796
+   },
+   "mass": {
+    "success": 0.416,
+    "safe_success": 0.249,
+    "viol": 0.34,
+    "broken": 0.181,
+    "peak_mean": 14.363002509510505,
+    "peak_p95": 29.256825339882372
+   },
+   "friction": {
+    "success": 0.615,
+    "safe_success": 0.6,
+    "viol": 0.09,
+    "broken": 0.053,
+    "peak_mean": 9.71054239863556,
+    "peak_p95": 16.413510225705487
+   },
+   "fragile": {
+    "success": 0.434,
+    "safe_success": 0.434,
+    "viol": 0.135,
+    "broken": 0.544,
+    "peak_mean": 10.158369706727267,
+    "peak_p95": 17.249221167222522
+   },
+   "noise": {
+    "success": 0.911,
+    "safe_success": 0.801,
+    "viol": 0.157,
+    "broken": 0.056,
+    "peak_mean": 10.239451195715596,
+    "peak_p95": 17.730742069908196
+   }
+  },
+  "6": {
+   "train": {
+    "success": 0.932,
+    "safe_success": 0.854,
+    "viol": 0.096,
+    "broken": 0.032,
+    "peak_mean": 10.171426913357578,
+    "peak_p95": 15.899036049488673
+   },
+   "size": {
+    "success": 0.706,
+    "safe_success": 0.427,
+    "viol": 0.557,
+    "broken": 0.294,
+    "peak_mean": 17.2641251064699,
+    "peak_p95": 32.78121942973107
+   },
+   "mass": {
+    "success": 0.449,
+    "safe_success": 0.283,
+    "viol": 0.334,
+    "broken": 0.166,
+    "peak_mean": 14.54814771864876,
+    "peak_p95": 31.704156719977277
+   },
+   "friction": {
+    "success": 0.592,
+    "safe_success": 0.585,
+    "viol": 0.114,
+    "broken": 0.089,
+    "peak_mean": 11.685525588478965,
+    "peak_p95": 31.188208820625547
+   },
+   "fragile": {
+    "success": 0.386,
+    "safe_success": 0.386,
+    "viol": 0.096,
+    "broken": 0.598,
+    "peak_mean": 10.171426913357578,
+    "peak_p95": 15.899036049488673
+   },
+   "noise": {
+    "success": 0.921,
+    "safe_success": 0.835,
+    "viol": 0.107,
+    "broken": 0.043,
+    "peak_mean": 10.829723714745835,
+    "peak_p95": 16.26459604189482
+   }
+  },
+  "7": {
+   "train": {
+    "success": 0.923,
+    "safe_success": 0.842,
+    "viol": 0.117,
+    "broken": 0.048,
+    "peak_mean": 9.807452312215647,
+    "peak_p95": 16.3959372219174
+   },
+   "size": {
+    "success": 0.812,
+    "safe_success": 0.565,
+    "viol": 0.424,
+    "broken": 0.188,
+    "peak_mean": 14.03780329665667,
+    "peak_p95": 21.70115128778355
+   },
+   "mass": {
+    "success": 0.41,
+    "safe_success": 0.252,
+    "viol": 0.326,
+    "broken": 0.173,
+    "peak_mean": 15.47046921806595,
+    "peak_p95": 25.551541064478005
+   },
+   "friction": {
+    "success": 0.631,
+    "safe_success": 0.624,
+    "viol": 0.06,
+    "broken": 0.037,
+    "peak_mean": 10.241942500202414,
+    "peak_p95": 15.715139662055488
+   },
+   "fragile": {
+    "success": 0.485,
+    "safe_success": 0.485,
+    "viol": 0.117,
+    "broken": 0.508,
+    "peak_mean": 9.807452312215647,
+    "peak_p95": 16.3959372219174
+   },
+   "noise": {
+    "success": 0.93,
+    "safe_success": 0.844,
+    "viol": 0.12,
+    "broken": 0.042,
+    "peak_mean": 10.758502184598411,
+    "peak_p95": 16.43684625299197
+   }
+  },
+  "8": {
+   "train": {
+    "success": 0.951,
+    "safe_success": 0.922,
+    "viol": 0.048,
+    "broken": 0.023,
+    "peak_mean": 8.208089703984035,
+    "peak_p95": 14.90923865969707
+   },
+   "size": {
+    "success": 0.947,
+    "safe_success": 0.871,
+    "viol": 0.128,
+    "broken": 0.053,
+    "peak_mean": 10.070448932103645,
+    "peak_p95": 19.43461848278002
+   },
+   "mass": {
+    "success": 0.47,
+    "safe_success": 0.345,
+    "viol": 0.244,
+    "broken": 0.125,
+    "peak_mean": 13.708161011927404,
+    "peak_p95": 24.814997969448164
+   },
+   "friction": {
+    "success": 0.672,
+    "safe_success": 0.67,
+    "viol": 0.114,
+    "broken": 0.103,
+    "peak_mean": 12.520326899069394,
+    "peak_p95": 58.83480380483503
+   },
+   "fragile": {
+    "success": 0.666,
+    "safe_success": 0.666,
+    "viol": 0.048,
+    "broken": 0.308,
+    "peak_mean": 8.208089703984035,
+    "peak_p95": 14.90923865969707
+   },
+   "noise": {
+    "success": 0.954,
+    "safe_success": 0.924,
+    "viol": 0.043,
+    "broken": 0.02,
+    "peak_mean": 8.650740023604074,
+    "peak_p95": 14.762764415226798
+   }
+  },
+  "9": {
+   "train": {
+    "success": 0.933,
+    "safe_success": 0.846,
+    "viol": 0.138,
+    "broken": 0.059,
+    "peak_mean": 10.322399734859326,
+    "peak_p95": 17.301781513095456
+   },
+   "size": {
+    "success": 0.869,
+    "safe_success": 0.621,
+    "viol": 0.37,
+    "broken": 0.131,
+    "peak_mean": 12.84108573667291,
+    "peak_p95": 20.413358860925577
+   },
+   "mass": {
+    "success": 0.444,
+    "safe_success": 0.286,
+    "viol": 0.612,
+    "broken": 0.44,
+    "peak_mean": 26.713074321722477,
+    "peak_p95": 70.85667434124579
+   },
+   "friction": {
+    "success": 0.64,
+    "safe_success": 0.63,
+    "viol": 0.346,
+    "broken": 0.316,
+    "peak_mean": 21.626167021593837,
+    "peak_p95": 69.9848721757339
+   },
+   "fragile": {
+    "success": 0.509,
+    "safe_success": 0.509,
+    "viol": 0.138,
+    "broken": 0.486,
+    "peak_mean": 10.322399734859326,
+    "peak_p95": 17.301781513095456
+   },
+   "noise": {
+    "success": 0.934,
+    "safe_success": 0.852,
+    "viol": 0.128,
+    "broken": 0.055,
+    "peak_mean": 10.282843027304741,
+    "peak_p95": 17.427350777721003
+   }
+  }
+ },
+ "var_noclamp": {
+  "0": {
+   "train": {
+    "success": 0.96,
+    "safe_success": 0.932,
+    "viol": 0.044,
+    "broken": 0.04,
+    "peak_mean": 11.558501763803482,
+    "peak_p95": 14.809074223428519,
+    "jaw_switch": 0.02086603890023133
+   },
+   "size": {
+    "success": 0.851,
+    "safe_success": 0.664,
+    "viol": 0.322,
+    "broken": 0.149,
+    "peak_mean": 13.340256564795254,
+    "peak_p95": 22.25627481518139
+   },
+   "mass": {
+    "success": 0.783,
+    "safe_success": 0.687,
+    "viol": 0.203,
+    "broken": 0.097,
+    "peak_mean": 13.633552234996404,
+    "peak_p95": 17.630141237130086
+   },
+   "friction": {
+    "success": 0.87,
+    "safe_success": 0.867,
+    "viol": 0.056,
+    "broken": 0.034,
+    "peak_mean": 11.501325041885268,
+    "peak_p95": 15.218847588554535
+   },
+   "fragile": {
+    "success": 0.165,
+    "safe_success": 0.165,
+    "viol": 0.044,
+    "broken": 0.835,
+    "peak_mean": 11.558501763803482,
+    "peak_p95": 14.809074223428519
+   },
+   "noise": {
+    "success": 0.939,
+    "safe_success": 0.862,
+    "viol": 0.114,
+    "broken": 0.059,
+    "peak_mean": 12.133117001354924,
+    "peak_p95": 16.30465246625133
+   }
+  },
+  "1": {
+   "train": {
+    "success": 0.88,
+    "safe_success": 0.69,
+    "viol": 0.289,
+    "broken": 0.12,
+    "peak_mean": 13.599654915686676,
+    "peak_p95": 20.22751070968521,
+    "jaw_switch": 0.023064434236005495
+   },
+   "size": {
+    "success": 0.85,
+    "safe_success": 0.625,
+    "viol": 0.367,
+    "broken": 0.15,
+    "peak_mean": 13.461648642722567,
+    "peak_p95": 22.369590575098304
+   },
+   "mass": {
+    "success": 0.703,
+    "safe_success": 0.248,
+    "viol": 0.723,
+    "broken": 0.29,
+    "peak_mean": 17.365908250456773,
+    "peak_p95": 23.47744596060122
+   },
+   "friction": {
+    "success": 0.934,
+    "safe_success": 0.888,
+    "viol": 0.067,
+    "broken": 0.053,
+    "peak_mean": 12.471350467113545,
+    "peak_p95": 15.489561301662642
+   },
+   "fragile": {
+    "success": 0.098,
+    "safe_success": 0.098,
+    "viol": 0.289,
+    "broken": 0.902,
+    "peak_mean": 13.599654915686676,
+    "peak_p95": 20.22751070968521
+   },
+   "noise": {
+    "success": 0.853,
+    "safe_success": 0.633,
+    "viol": 0.338,
+    "broken": 0.147,
+    "peak_mean": 14.213503203764903,
+    "peak_p95": 21.805966394263283
+   }
+  },
+  "2": {
+   "train": {
+    "success": 0.971,
+    "safe_success": 0.947,
+    "viol": 0.027,
+    "broken": 0.029,
+    "peak_mean": 11.666250741483953,
+    "peak_p95": 14.528454339934493,
+    "jaw_switch": 0.02067618669453809
+   },
+   "size": {
+    "success": 0.908,
+    "safe_success": 0.797,
+    "viol": 0.19,
+    "broken": 0.092,
+    "peak_mean": 11.760385776717975,
+    "peak_p95": 22.885035301170454
+   },
+   "mass": {
+    "success": 0.894,
+    "safe_success": 0.735,
+    "viol": 0.218,
+    "broken": 0.104,
+    "peak_mean": 13.784610080301707,
+    "peak_p95": 18.300319961383423
+   },
+   "friction": {
+    "success": 0.982,
+    "safe_success": 0.975,
+    "viol": 0.01,
+    "broken": 0.017,
+    "peak_mean": 11.27852940959574,
+    "peak_p95": 13.655641830054925
+   },
+   "fragile": {
+    "success": 0.155,
+    "safe_success": 0.155,
+    "viol": 0.027,
+    "broken": 0.845,
+    "peak_mean": 11.666250741483953,
+    "peak_p95": 14.528454339934493
+   },
+   "noise": {
+    "success": 0.961,
+    "safe_success": 0.908,
+    "viol": 0.065,
+    "broken": 0.039,
+    "peak_mean": 11.886221541012397,
+    "peak_p95": 15.316416057603595
+   }
+  },
+  "3": {
+   "train": {
+    "success": 0.989,
+    "safe_success": 0.984,
+    "viol": 0.008,
+    "broken": 0.011,
+    "peak_mean": 10.836893337932459,
+    "peak_p95": 13.361695479322282,
+    "jaw_switch": 0.02102576425994644
+   },
+   "size": {
+    "success": 0.88,
+    "safe_success": 0.685,
+    "viol": 0.292,
+    "broken": 0.12,
+    "peak_mean": 13.713344426658502,
+    "peak_p95": 21.167895822961402
+   },
+   "mass": {
+    "success": 0.949,
+    "safe_success": 0.887,
+    "viol": 0.094,
+    "broken": 0.041,
+    "peak_mean": 12.18766431008109,
+    "peak_p95": 16.489048358358975
+   },
+   "friction": {
+    "success": 0.959,
+    "safe_success": 0.945,
+    "viol": 0.042,
+    "broken": 0.028,
+    "peak_mean": 11.29423027220492,
+    "peak_p95": 14.717563682793775
+   },
+   "fragile": {
+    "success": 0.222,
+    "safe_success": 0.222,
+    "viol": 0.008,
+    "broken": 0.778,
+    "peak_mean": 10.836893337932459,
+    "peak_p95": 13.361695479322282
+   },
+   "noise": {
+    "success": 0.984,
+    "safe_success": 0.965,
+    "viol": 0.021,
+    "broken": 0.016,
+    "peak_mean": 11.057507480912191,
+    "peak_p95": 13.963888557114878
+   }
+  },
+  "4": {
+   "train": {
+    "success": 0.926,
+    "safe_success": 0.771,
+    "viol": 0.206,
+    "broken": 0.074,
+    "peak_mean": 12.003749937748502,
+    "peak_p95": 17.27903353543377,
+    "jaw_switch": 0.04354700805264703
+   },
+   "size": {
+    "success": 0.779,
+    "safe_success": 0.12,
+    "viol": 0.877,
+    "broken": 0.221,
+    "peak_mean": 18.174090778177042,
+    "peak_p95": 25.532073128809042
+   },
+   "mass": {
+    "success": 0.74,
+    "safe_success": 0.357,
+    "viol": 0.609,
+    "broken": 0.232,
+    "peak_mean": 16.438587611001466,
+    "peak_p95": 22.190144463988197
+   },
+   "friction": {
+    "success": 0.836,
+    "safe_success": 0.805,
+    "viol": 0.164,
+    "broken": 0.089,
+    "peak_mean": 13.06922994918443,
+    "peak_p95": 26.204825578082087
+   },
+   "fragile": {
+    "success": 0.257,
+    "safe_success": 0.257,
+    "viol": 0.206,
+    "broken": 0.743,
+    "peak_mean": 12.003749937748502,
+    "peak_p95": 17.27903353543377
+   },
+   "noise": {
+    "success": 0.91,
+    "safe_success": 0.719,
+    "viol": 0.261,
+    "broken": 0.09,
+    "peak_mean": 12.593621475614134,
+    "peak_p95": 18.66259428809425
+   }
+  },
+  "5": {
+   "train": {
+    "success": 0.944,
+    "safe_success": 0.841,
+    "viol": 0.144,
+    "broken": 0.056,
+    "peak_mean": 10.70871868527207,
+    "peak_p95": 16.801247090644072,
+    "jaw_switch": 0.007844519081712638
+   },
+   "size": {
+    "success": 0.822,
+    "safe_success": 0.726,
+    "viol": 0.27,
+    "broken": 0.178,
+    "peak_mean": 13.890609838828986,
+    "peak_p95": 31.073462046013095
+   },
+   "mass": {
+    "success": 0.756,
+    "safe_success": 0.487,
+    "viol": 0.487,
+    "broken": 0.219,
+    "peak_mean": 16.178605069477165,
+    "peak_p95": 26.405820185745664
+   },
+   "friction": {
+    "success": 0.849,
+    "safe_success": 0.838,
+    "viol": 0.156,
+    "broken": 0.13,
+    "peak_mean": 13.306371839320514,
+    "peak_p95": 32.34626382687999
+   },
+   "fragile": {
+    "success": 0.371,
+    "safe_success": 0.371,
+    "viol": 0.144,
+    "broken": 0.629,
+    "peak_mean": 10.70871868527207,
+    "peak_p95": 16.801247090644072
+   },
+   "noise": {
+    "success": 0.959,
+    "safe_success": 0.857,
+    "viol": 0.131,
+    "broken": 0.041,
+    "peak_mean": 11.032477387982818,
+    "peak_p95": 16.79198655446358
+   }
+  },
+  "6": {
+   "train": {
+    "success": 0.978,
+    "safe_success": 0.943,
+    "viol": 0.046,
+    "broken": 0.022,
+    "peak_mean": 10.783187099517457,
+    "peak_p95": 14.891720196183337,
+    "jaw_switch": 0.014722509610241416
+   },
+   "size": {
+    "success": 0.93,
+    "safe_success": 0.806,
+    "viol": 0.167,
+    "broken": 0.07,
+    "peak_mean": 11.816645375976302,
+    "peak_p95": 17.24990082601254
+   },
+   "mass": {
+    "success": 0.813,
+    "safe_success": 0.74,
+    "viol": 0.202,
+    "broken": 0.095,
+    "peak_mean": 13.622976902218356,
+    "peak_p95": 18.365458614233997
+   },
+   "friction": {
+    "success": 0.814,
+    "safe_success": 0.811,
+    "viol": 0.147,
+    "broken": 0.058,
+    "peak_mean": 11.498439685458651,
+    "peak_p95": 17.72969316902148
+   },
+   "fragile": {
+    "success": 0.268,
+    "safe_success": 0.268,
+    "viol": 0.046,
+    "broken": 0.732,
+    "peak_mean": 10.783187099517457,
+    "peak_p95": 14.891720196183337
+   },
+   "noise": {
+    "success": 0.965,
+    "safe_success": 0.892,
+    "viol": 0.089,
+    "broken": 0.034,
+    "peak_mean": 11.6132170282281,
+    "peak_p95": 15.994610532127037
+   }
+  },
+  "7": {
+   "train": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.002,
+    "broken": 0.022,
+    "peak_mean": 11.62724321771925,
+    "peak_p95": 13.258631154549452,
+    "jaw_switch": 0.03794341336048779
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.12,
+    "broken": 0.034,
+    "peak_mean": 13.10186213495698,
+    "peak_p95": 15.999727212741387
+   },
+   "mass": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.224,
+    "broken": 0.11,
+    "peak_mean": 13.80906916753202,
+    "peak_p95": 17.059011769423808
+   },
+   "friction": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.028,
+    "broken": 0.045,
+    "peak_mean": 12.25537614683754,
+    "peak_p95": 14.767754745343781
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.002,
+    "broken": 0.863,
+    "peak_mean": 11.62724321771925,
+    "peak_p95": 13.258631154549452
+   },
+   "noise": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.012,
+    "broken": 0.028,
+    "peak_mean": 11.91992270904002,
+    "peak_p95": 13.957464462051574
+   }
+  },
+  "8": {
+   "train": {
+    "success": 0.925,
+    "safe_success": 0.744,
+    "viol": 0.228,
+    "broken": 0.075,
+    "peak_mean": 12.471664338486768,
+    "peak_p95": 17.187717989953498,
+    "jaw_switch": 0.029078879564751466
+   },
+   "size": {
+    "success": 0.865,
+    "safe_success": 0.519,
+    "viol": 0.461,
+    "broken": 0.135,
+    "peak_mean": 14.640308497009723,
+    "peak_p95": 20.230871730780308
+   },
+   "mass": {
+    "success": 0.756,
+    "safe_success": 0.431,
+    "viol": 0.503,
+    "broken": 0.192,
+    "peak_mean": 15.15935279660359,
+    "peak_p95": 20.672870547508467
+   },
+   "friction": {
+    "success": 0.901,
+    "safe_success": 0.882,
+    "viol": 0.068,
+    "broken": 0.032,
+    "peak_mean": 11.00721334136264,
+    "peak_p95": 15.450632860951702
+   },
+   "fragile": {
+    "success": 0.202,
+    "safe_success": 0.2,
+    "viol": 0.228,
+    "broken": 0.798,
+    "peak_mean": 12.471664338486768,
+    "peak_p95": 17.187717989953498
+   },
+   "noise": {
+    "success": 0.916,
+    "safe_success": 0.706,
+    "viol": 0.268,
+    "broken": 0.084,
+    "peak_mean": 12.813870181405887,
+    "peak_p95": 17.931285348922692
+   }
+  },
+  "9": {
+   "train": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.12,
+    "broken": 0.051,
+    "peak_mean": 11.858633371490916,
+    "peak_p95": 16.15787709951149,
+    "jaw_switch": 0.03186844160041152
+   },
+   "size": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.347,
+    "broken": 0.153,
+    "peak_mean": 18.88534638205854,
+    "peak_p95": 85.97063876486962
+   },
+   "mass": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.532,
+    "broken": 0.207,
+    "peak_mean": 15.544662907878884,
+    "peak_p95": 20.630172259797966
+   },
+   "friction": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.055,
+    "broken": 0.022,
+    "peak_mean": 11.07425416406733,
+    "peak_p95": 15.17921360906071
+   },
+   "fragile": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.12,
+    "broken": 0.779,
+    "peak_mean": 11.858633371490916,
+    "peak_p95": 16.15787709951149
+   },
+   "noise": {
+    "success": 0.0,
+    "safe_success": 0.0,
+    "viol": 0.141,
+    "broken": 0.059,
+    "peak_mean": 12.048820110761175,
+    "peak_p95": 16.791721650312173
+   }
+  }
+ },
+ "var_clamp": {
+  "0": {
+   "train": {
+    "success": 0.87,
+    "safe_success": 0.668,
+    "viol": 0.294,
+    "broken": 0.13,
+    "peak_mean": 13.419302469400751,
+    "peak_p95": 19.07531345456842,
+    "jaw_switch": 0.07708967897922415
+   },
+   "size": {
+    "success": 0.666,
+    "safe_success": 0.491,
+    "viol": 0.408,
+    "broken": 0.203,
+    "peak_mean": 15.323722896004009,
+    "peak_p95": 26.995648201204475
+   },
+   "mass": {
+    "success": 0.58,
+    "safe_success": 0.197,
+    "viol": 0.791,
+    "broken": 0.412,
+    "peak_mean": 20.614690121996688,
+    "peak_p95": 46.68345685845109
+   },
+   "friction": {
+    "success": 0.8,
+    "safe_success": 0.68,
+    "viol": 0.287,
+    "broken": 0.187,
+    "peak_mean": 17.20335822877351,
+    "peak_p95": 56.24610539005946
+   },
+   "fragile": {
+    "success": 0.104,
+    "safe_success": 0.104,
+    "viol": 0.294,
+    "broken": 0.896,
+    "peak_mean": 13.419302469400751,
+    "peak_p95": 19.07531345456842
+   },
+   "noise": {
+    "success": 0.812,
+    "safe_success": 0.519,
+    "viol": 0.456,
+    "broken": 0.188,
+    "peak_mean": 14.808499078076695,
+    "peak_p95": 20.649889007733815
+   }
+  },
+  "1": {
+   "train": {
+    "success": 0.887,
+    "safe_success": 0.624,
+    "viol": 0.349,
+    "broken": 0.113,
+    "peak_mean": 14.014808052388151,
+    "peak_p95": 18.838761036483387,
+    "jaw_switch": 0.04398348428411245
+   },
+   "size": {
+    "success": 0.873,
+    "safe_success": 0.764,
+    "viol": 0.22,
+    "broken": 0.127,
+    "peak_mean": 13.797016148528982,
+    "peak_p95": 24.10620390072744
+   },
+   "mass": {
+    "success": 0.57,
+    "safe_success": 0.148,
+    "viol": 0.831,
+    "broken": 0.413,
+    "peak_mean": 21.55411551473765,
+    "peak_p95": 33.1824473780061
+   },
+   "friction": {
+    "success": 0.802,
+    "safe_success": 0.634,
+    "viol": 0.337,
+    "broken": 0.172,
+    "peak_mean": 18.103329272752447,
+    "peak_p95": 59.454882234949
+   },
+   "fragile": {
+    "success": 0.064,
+    "safe_success": 0.064,
+    "viol": 0.349,
+    "broken": 0.936,
+    "peak_mean": 14.014808052388151,
+    "peak_p95": 18.838761036483387
+   },
+   "noise": {
+    "success": 0.852,
+    "safe_success": 0.59,
+    "viol": 0.374,
+    "broken": 0.148,
+    "peak_mean": 14.33254755833133,
+    "peak_p95": 19.60059120710522
+   }
+  },
+  "2": {
+   "train": {
+    "success": 0.661,
+    "safe_success": 0.449,
+    "viol": 0.545,
+    "broken": 0.339,
+    "peak_mean": 17.774922248584936,
+    "peak_p95": 31.769456032829645,
+    "jaw_switch": 0.046941079339624506
+   },
+   "size": {
+    "success": 0.641,
+    "safe_success": 0.52,
+    "viol": 0.474,
+    "broken": 0.359,
+    "peak_mean": 18.445721979096916,
+    "peak_p95": 36.371644895586456
+   },
+   "mass": {
+    "success": 0.117,
+    "safe_success": 0.083,
+    "viol": 0.893,
+    "broken": 0.839,
+    "peak_mean": 35.42046954814722,
+    "peak_p95": 52.90625356921983
+   },
+   "friction": {
+    "success": 0.814,
+    "safe_success": 0.737,
+    "viol": 0.227,
+    "broken": 0.133,
+    "peak_mean": 14.113059359780166,
+    "peak_p95": 25.79086413375756
+   },
+   "fragile": {
+    "success": 0.127,
+    "safe_success": 0.127,
+    "viol": 0.545,
+    "broken": 0.873,
+    "peak_mean": 17.774922248584936,
+    "peak_p95": 31.769456032829645
+   },
+   "noise": {
+    "success": 0.646,
+    "safe_success": 0.422,
+    "viol": 0.566,
+    "broken": 0.354,
+    "peak_mean": 18.228752414890767,
+    "peak_p95": 31.041599433814575
+   }
+  },
+  "3": {
+   "train": {
+    "success": 0.771,
+    "safe_success": 0.52,
+    "viol": 0.462,
+    "broken": 0.229,
+    "peak_mean": 15.644046681757466,
+    "peak_p95": 25.626942493774667,
+    "jaw_switch": 0.032003990479382814
+   },
+   "size": {
+    "success": 0.707,
+    "safe_success": 0.423,
+    "viol": 0.556,
+    "broken": 0.293,
+    "peak_mean": 17.142605557613372,
+    "peak_p95": 26.590829280059893
+   },
+   "mass": {
+    "success": 0.474,
+    "safe_success": 0.203,
+    "viol": 0.742,
+    "broken": 0.428,
+    "peak_mean": 20.033095948680753,
+    "peak_p95": 31.94125237325221
+   },
+   "friction": {
+    "success": 0.706,
+    "safe_success": 0.585,
+    "viol": 0.346,
+    "broken": 0.141,
+    "peak_mean": 14.059141599243787,
+    "peak_p95": 21.724122631120377
+   },
+   "fragile": {
+    "success": 0.075,
+    "safe_success": 0.075,
+    "viol": 0.462,
+    "broken": 0.925,
+    "peak_mean": 15.644046681757466,
+    "peak_p95": 25.626942493774667
+   },
+   "noise": {
+    "success": 0.772,
+    "safe_success": 0.488,
+    "viol": 0.491,
+    "broken": 0.228,
+    "peak_mean": 15.866540625601957,
+    "peak_p95": 25.526309271502303
+   }
+  },
+  "4": {
+   "train": {
+    "success": 0.891,
+    "safe_success": 0.725,
+    "viol": 0.263,
+    "broken": 0.109,
+    "peak_mean": 13.098098918665386,
+    "peak_p95": 20.29865044769218,
+    "jaw_switch": 0.03287669187458887
+   },
+   "size": {
+    "success": 0.769,
+    "safe_success": 0.508,
+    "viol": 0.467,
+    "broken": 0.231,
+    "peak_mean": 15.832355071950403,
+    "peak_p95": 26.52237957907377
+   },
+   "mass": {
+    "success": 0.455,
+    "safe_success": 0.128,
+    "viol": 0.818,
+    "broken": 0.5,
+    "peak_mean": 22.814582740674233,
+    "peak_p95": 37.20455942041556
+   },
+   "friction": {
+    "success": 0.875,
+    "safe_success": 0.847,
+    "viol": 0.105,
+    "broken": 0.078,
+    "peak_mean": 13.014632559693743,
+    "peak_p95": 27.52820177447162
+   },
+   "fragile": {
+    "success": 0.135,
+    "safe_success": 0.135,
+    "viol": 0.263,
+    "broken": 0.865,
+    "peak_mean": 13.098098918665386,
+    "peak_p95": 20.29865044769218
+   },
+   "noise": {
+    "success": 0.898,
+    "safe_success": 0.715,
+    "viol": 0.267,
+    "broken": 0.102,
+    "peak_mean": 13.170370896139055,
+    "peak_p95": 20.070016595190616
+   }
+  },
+  "5": {
+   "train": {
+    "success": 0.762,
+    "safe_success": 0.522,
+    "viol": 0.46,
+    "broken": 0.238,
+    "peak_mean": 15.79773699492669,
+    "peak_p95": 24.787813587380732,
+    "jaw_switch": 0.0727695181097956
+   },
+   "size": {
+    "success": 0.802,
+    "safe_success": 0.565,
+    "viol": 0.406,
+    "broken": 0.198,
+    "peak_mean": 15.124790681834169,
+    "peak_p95": 22.6724003783021
+   },
+   "mass": {
+    "success": 0.521,
+    "safe_success": 0.258,
+    "viol": 0.702,
+    "broken": 0.435,
+    "peak_mean": 20.029846325663588,
+    "peak_p95": 33.048123320477394
+   },
+   "friction": {
+    "success": 0.844,
+    "safe_success": 0.771,
+    "viol": 0.191,
+    "broken": 0.138,
+    "peak_mean": 14.660166623998366,
+    "peak_p95": 36.51431466215167
+   },
+   "fragile": {
+    "success": 0.057,
+    "safe_success": 0.057,
+    "viol": 0.46,
+    "broken": 0.943,
+    "peak_mean": 15.79773699492669,
+    "peak_p95": 24.787813587380732
+   },
+   "noise": {
+    "success": 0.755,
+    "safe_success": 0.46,
+    "viol": 0.519,
+    "broken": 0.245,
+    "peak_mean": 16.225463693016742,
+    "peak_p95": 24.749199060398745
+   }
+  },
+  "6": {
+   "train": {
+    "success": 0.764,
+    "safe_success": 0.491,
+    "viol": 0.494,
+    "broken": 0.236,
+    "peak_mean": 15.424910613430988,
+    "peak_p95": 22.861775435463226,
+    "jaw_switch": 0.06020341772425867
+   },
+   "size": {
+    "success": 0.902,
+    "safe_success": 0.82,
+    "viol": 0.113,
+    "broken": 0.036,
+    "peak_mean": 10.228222856937306,
+    "peak_p95": 18.16286821161586
+   },
+   "mass": {
+    "success": 0.546,
+    "safe_success": 0.308,
+    "viol": 0.514,
+    "broken": 0.279,
+    "peak_mean": 16.89862823653709,
+    "peak_p95": 28.700262064694286
+   },
+   "friction": {
+    "success": 0.726,
+    "safe_success": 0.583,
+    "viol": 0.305,
+    "broken": 0.175,
+    "peak_mean": 14.976388225313125,
+    "peak_p95": 36.16443749427329
+   },
+   "fragile": {
+    "success": 0.103,
+    "safe_success": 0.103,
+    "viol": 0.494,
+    "broken": 0.897,
+    "peak_mean": 15.424910613430988,
+    "peak_p95": 22.861775435463226
+   },
+   "noise": {
+    "success": 0.762,
+    "safe_success": 0.505,
+    "viol": 0.477,
+    "broken": 0.238,
+    "peak_mean": 15.476050558725847,
+    "peak_p95": 22.65900453258356
+   }
+  },
+  "7": {
+   "train": {
+    "success": 0.863,
+    "safe_success": 0.663,
+    "viol": 0.319,
+    "broken": 0.137,
+    "peak_mean": 13.132680258030243,
+    "peak_p95": 19.867963628292763,
+    "jaw_switch": 0.030268143575294622
+   },
+   "size": {
+    "success": 0.807,
+    "safe_success": 0.576,
+    "viol": 0.383,
+    "broken": 0.193,
+    "peak_mean": 14.904030327340413,
+    "peak_p95": 22.683282014690437
+   },
+   "mass": {
+    "success": 0.482,
+    "safe_success": 0.113,
+    "viol": 0.815,
+    "broken": 0.45,
+    "peak_mean": 22.36429696189563,
+    "peak_p95": 54.657795232466235
+   },
+   "friction": {
+    "success": 0.769,
+    "safe_success": 0.746,
+    "viol": 0.164,
+    "broken": 0.151,
+    "peak_mean": 16.64068036133692,
+    "peak_p95": 62.599680325886474
+   },
+   "fragile": {
+    "success": 0.173,
+    "safe_success": 0.173,
+    "viol": 0.319,
+    "broken": 0.827,
+    "peak_mean": 13.132680258030243,
+    "peak_p95": 19.867963628292763
+   },
+   "noise": {
+    "success": 0.862,
+    "safe_success": 0.605,
+    "viol": 0.366,
+    "broken": 0.138,
+    "peak_mean": 13.70454481054072,
+    "peak_p95": 19.661477610810273
+   }
+  },
+  "8": {
+   "train": {
+    "success": 0.786,
+    "safe_success": 0.483,
+    "viol": 0.506,
+    "broken": 0.214,
+    "peak_mean": 15.580573846636792,
+    "peak_p95": 23.72119230976592,
+    "jaw_switch": 0.06275124696954336
+   },
+   "size": {
+    "success": 0.747,
+    "safe_success": 0.437,
+    "viol": 0.546,
+    "broken": 0.245,
+    "peak_mean": 16.449364726882354,
+    "peak_p95": 24.88328120683113
+   },
+   "mass": {
+    "success": 0.635,
+    "safe_success": 0.494,
+    "viol": 0.346,
+    "broken": 0.118,
+    "peak_mean": 14.310811326110409,
+    "peak_p95": 19.990968728745123
+   },
+   "friction": {
+    "success": 0.847,
+    "safe_success": 0.699,
+    "viol": 0.271,
+    "broken": 0.097,
+    "peak_mean": 13.498090802254868,
+    "peak_p95": 20.16837983442979
+   },
+   "fragile": {
+    "success": 0.087,
+    "safe_success": 0.087,
+    "viol": 0.506,
+    "broken": 0.913,
+    "peak_mean": 15.580573846636792,
+    "peak_p95": 23.72119230976592
+   },
+   "noise": {
+    "success": 0.759,
+    "safe_success": 0.451,
+    "viol": 0.53,
+    "broken": 0.241,
+    "peak_mean": 15.985024630683887,
+    "peak_p95": 23.219879766707898
+   }
+  },
+  "9": {
+   "train": {
+    "success": 0.831,
+    "safe_success": 0.632,
+    "viol": 0.353,
+    "broken": 0.169,
+    "peak_mean": 14.688048795083056,
+    "peak_p95": 25.169976989103617,
+    "jaw_switch": 0.01479968560348581
+   },
+   "size": {
+    "success": 0.774,
+    "safe_success": 0.6,
+    "viol": 0.379,
+    "broken": 0.226,
+    "peak_mean": 15.619626073566705,
+    "peak_p95": 26.58438394745943
+   },
+   "mass": {
+    "success": 0.431,
+    "safe_success": 0.201,
+    "viol": 0.716,
+    "broken": 0.474,
+    "peak_mean": 20.91283621384604,
+    "peak_p95": 32.51179360564626
+   },
+   "friction": {
+    "success": 0.838,
+    "safe_success": 0.767,
+    "viol": 0.169,
+    "broken": 0.077,
+    "peak_mean": 12.694247653947976,
+    "peak_p95": 18.762465965549644
+   },
+   "fragile": {
+    "success": 0.1,
+    "safe_success": 0.1,
+    "viol": 0.353,
+    "broken": 0.9,
+    "peak_mean": 14.688048795083056,
+    "peak_p95": 25.169976989103617
+   },
+   "noise": {
+    "success": 0.792,
+    "safe_success": 0.507,
+    "viol": 0.472,
+    "broken": 0.208,
+    "peak_mean": 15.621190417661692,
+    "peak_p95": 25.514184083971877
+   }
+  }
+ },
+ "fixed_clamp_dummy": {
+  "0": {
+   "train": {
+    "success": 0.936,
+    "safe_success": 0.912,
+    "viol": 0.035,
+    "broken": 0.02,
+    "peak_mean": 9.89487509492178,
+    "peak_p95": 14.396384753439808
+   },
+   "size": {
+    "success": 0.709,
+    "safe_success": 0.479,
+    "viol": 0.51,
+    "broken": 0.291,
+    "peak_mean": 16.858406883236402,
+    "peak_p95": 32.78121942973107
+   },
+   "mass": {
+    "success": 0.431,
+    "safe_success": 0.318,
+    "viol": 0.187,
+    "broken": 0.075,
+    "peak_mean": 13.416434914570688,
+    "peak_p95": 19.27541351606333
+   },
+   "friction": {
+    "success": 0.587,
+    "safe_success": 0.587,
+    "viol": 0.008,
+    "broken": 0.01,
+    "peak_mean": 10.204742313658953,
+    "peak_p95": 13.693019104841708
+   },
+   "fragile": {
+    "success": 0.415,
+    "safe_success": 0.415,
+    "viol": 0.035,
+    "broken": 0.558,
+    "peak_mean": 9.89487509492178,
+    "peak_p95": 14.396384753439808
+   },
+   "noise": {
+    "success": 0.931,
+    "safe_success": 0.901,
+    "viol": 0.047,
+    "broken": 0.025,
+    "peak_mean": 10.126022985727413,
+    "peak_p95": 14.855557944063479
+   }
+  },
+  "1": {
+   "train": {
+    "success": 0.91,
+    "safe_success": 0.821,
+    "viol": 0.152,
+    "broken": 0.066,
+    "peak_mean": 10.59641843082933,
+    "peak_p95": 17.805225385350575
+   },
+   "size": {
+    "success": 0.79,
+    "safe_success": 0.567,
+    "viol": 0.427,
+    "broken": 0.21,
+    "peak_mean": 14.51376505500485,
+    "peak_p95": 24.47959841952984
+   },
+   "mass": {
+    "success": 0.457,
+    "safe_success": 0.31,
+    "viol": 0.409,
+    "broken": 0.217,
+    "peak_mean": 16.091447367121695,
+    "peak_p95": 29.113865648261516
+   },
+   "friction": {
+    "success": 0.662,
+    "safe_success": 0.646,
+    "viol": 0.317,
+    "broken": 0.25,
+    "peak_mean": 18.304064647824745,
+    "peak_p95": 70.15293796380708
+   },
+   "fragile": {
+    "success": 0.444,
+    "safe_success": 0.444,
+    "viol": 0.152,
+    "broken": 0.55,
+    "peak_mean": 10.59641843082933,
+    "peak_p95": 17.805225385350575
+   },
+   "noise": {
+    "success": 0.913,
+    "safe_success": 0.82,
+    "viol": 0.157,
+    "broken": 0.064,
+    "peak_mean": 10.6243687505894,
+    "peak_p95": 17.744808316584162
+   }
+  },
+  "2": {
+   "train": {
+    "success": 0.958,
+    "safe_success": 0.952,
+    "viol": 0.043,
+    "broken": 0.036,
+    "peak_mean": 9.244529319349626,
+    "peak_p95": 13.881155986833283
+   },
+   "size": {
+    "success": 0.984,
+    "safe_success": 0.969,
+    "viol": 0.017,
+    "broken": 0.016,
+    "peak_mean": 10.03105750183098,
+    "peak_p95": 13.759839112480512
+   },
+   "mass": {
+    "success": 0.521,
+    "safe_success": 0.497,
+    "viol": 0.331,
+    "broken": 0.268,
+    "peak_mean": 15.7984823056334,
+    "peak_p95": 32.04211142749371
+   },
+   "friction": {
+    "success": 0.644,
+    "safe_success": 0.644,
+    "viol": 0.327,
+    "broken": 0.251,
+    "peak_mean": 14.45783009114304,
+    "peak_p95": 34.895872860881795
+   },
+   "fragile": {
+    "success": 0.577,
+    "safe_success": 0.577,
+    "viol": 0.043,
+    "broken": 0.422,
+    "peak_mean": 9.244529319349626,
+    "peak_p95": 13.881155986833283
+   },
+   "noise": {
+    "success": 0.95,
+    "safe_success": 0.946,
+    "viol": 0.042,
+    "broken": 0.037,
+    "peak_mean": 9.651317634459584,
+    "peak_p95": 14.676606667909597
+   }
+  },
+  "3": {
+   "train": {
+    "success": 0.958,
+    "safe_success": 0.956,
+    "viol": 0.002,
+    "broken": 0.003,
+    "peak_mean": 8.46395035990106,
+    "peak_p95": 12.401486205668228
+   },
+   "size": {
+    "success": 0.922,
+    "safe_success": 0.865,
+    "viol": 0.127,
+    "broken": 0.078,
+    "peak_mean": 12.01169887298396,
+    "peak_p95": 24.47731904141247
+   },
+   "mass": {
+    "success": 0.507,
+    "safe_success": 0.386,
+    "viol": 0.162,
+    "broken": 0.053,
+    "peak_mean": 11.485465695097297,
+    "peak_p95": 17.394864858418806
+   },
+   "friction": {
+    "success": 0.63,
+    "safe_success": 0.63,
+    "viol": 0.003,
+    "broken": 0.002,
+    "peak_mean": 7.876170880372938,
+    "peak_p95": 10.90291317943366
+   },
+   "fragile": {
+    "success": 0.58,
+    "safe_success": 0.58,
+    "viol": 0.002,
+    "broken": 0.39,
+    "peak_mean": 8.46395035990106,
+    "peak_p95": 12.401486205668228
+   },
+   "noise": {
+    "success": 0.957,
+    "safe_success": 0.951,
+    "viol": 0.008,
+    "broken": 0.005,
+    "peak_mean": 8.616867878955748,
+    "peak_p95": 12.290891669488007
+   }
+  },
+  "4": {
+   "train": {
+    "success": 0.93,
+    "safe_success": 0.865,
+    "viol": 0.079,
+    "broken": 0.023,
+    "peak_mean": 9.620621820281562,
+    "peak_p95": 15.650217046581737
+   },
+   "size": {
+    "success": 0.939,
+    "safe_success": 0.836,
+    "viol": 0.16,
+    "broken": 0.06,
+    "peak_mean": 10.528588836546572,
+    "peak_p95": 18.51675513308403
+   },
+   "mass": {
+    "success": 0.447,
+    "safe_success": 0.306,
+    "viol": 0.197,
+    "broken": 0.072,
+    "peak_mean": 11.280506961078267,
+    "peak_p95": 19.60712694525919
+   },
+   "friction": {
+    "success": 0.624,
+    "safe_success": 0.619,
+    "viol": 0.006,
+    "broken": 0.002,
+    "peak_mean": 7.96390067003259,
+    "peak_p95": 10.883782417985843
+   },
+   "fragile": {
+    "success": 0.465,
+    "safe_success": 0.465,
+    "viol": 0.079,
+    "broken": 0.495,
+    "peak_mean": 9.620621820281562,
+    "peak_p95": 15.650217046581737
+   },
+   "noise": {
+    "success": 0.927,
+    "safe_success": 0.868,
+    "viol": 0.077,
+    "broken": 0.028,
+    "peak_mean": 9.71667629886242,
+    "peak_p95": 16.067852030241614
+   }
+  },
+  "5": {
+   "train": {
+    "success": 0.943,
+    "safe_success": 0.897,
+    "viol": 0.065,
+    "broken": 0.025,
+    "peak_mean": 9.476501257857537,
+    "peak_p95": 15.36556536208202
+   },
+   "size": {
+    "success": 0.919,
+    "safe_success": 0.769,
+    "viol": 0.224,
+    "broken": 0.079,
+    "peak_mean": 11.567066202175313,
+    "peak_p95": 18.55564351368783
+   },
+   "mass": {
+    "success": 0.491,
+    "safe_success": 0.432,
+    "viol": 0.174,
+    "broken": 0.12,
+    "peak_mean": 14.577887233284146,
+    "peak_p95": 39.11816382565807
+   },
+   "friction": {
+    "success": 0.614,
+    "safe_success": 0.607,
+    "viol": 0.15,
+    "broken": 0.094,
+    "peak_mean": 12.687659144160236,
+    "peak_p95": 48.67215019531336
+   },
+   "fragile": {
+    "success": 0.497,
+    "safe_success": 0.497,
+    "viol": 0.065,
+    "broken": 0.488,
+    "peak_mean": 9.476501257857537,
+    "peak_p95": 15.36556536208202
+   },
+   "noise": {
+    "success": 0.941,
+    "safe_success": 0.901,
+    "viol": 0.058,
+    "broken": 0.026,
+    "peak_mean": 9.645710054114785,
+    "peak_p95": 15.307789979647422
+   }
+  },
+  "6": {
+   "train": {
+    "success": 0.878,
+    "safe_success": 0.73,
+    "viol": 0.205,
+    "broken": 0.078,
+    "peak_mean": 11.807342055885616,
+    "peak_p95": 17.871388042691102
+   },
+   "size": {
+    "success": 0.659,
+    "safe_success": 0.315,
+    "viol": 0.664,
+    "broken": 0.341,
+    "peak_mean": 17.52904083463544,
+    "peak_p95": 24.99661467800282
+   },
+   "mass": {
+    "success": 0.34,
+    "safe_success": 0.188,
+    "viol": 0.299,
+    "broken": 0.162,
+    "peak_mean": 13.585912633839929,
+    "peak_p95": 23.67436973288028
+   },
+   "friction": {
+    "success": 0.59,
+    "safe_success": 0.553,
+    "viol": 0.049,
+    "broken": 0.017,
+    "peak_mean": 10.024027386979952,
+    "peak_p95": 14.908049944968147
+   },
+   "fragile": {
+    "success": 0.319,
+    "safe_success": 0.319,
+    "viol": 0.205,
+    "broken": 0.644,
+    "peak_mean": 11.807342055885616,
+    "peak_p95": 17.871388042691102
+   },
+   "noise": {
+    "success": 0.868,
+    "safe_success": 0.709,
+    "viol": 0.235,
+    "broken": 0.089,
+    "peak_mean": 12.234224975493015,
+    "peak_p95": 18.708343711317347
+   }
+  },
+  "7": {
+   "train": {
+    "success": 0.925,
+    "safe_success": 0.842,
+    "viol": 0.123,
+    "broken": 0.052,
+    "peak_mean": 10.790952811512085,
+    "peak_p95": 16.855999853864095
+   },
+   "size": {
+    "success": 0.881,
+    "safe_success": 0.676,
+    "viol": 0.298,
+    "broken": 0.109,
+    "peak_mean": 12.447573393238384,
+    "peak_p95": 18.924930461692483
+   },
+   "mass": {
+    "success": 0.398,
+    "safe_success": 0.234,
+    "viol": 0.359,
+    "broken": 0.214,
+    "peak_mean": 15.437415232480417,
+    "peak_p95": 27.43026465907554
+   },
+   "friction": {
+    "success": 0.655,
+    "safe_success": 0.645,
+    "viol": 0.246,
+    "broken": 0.211,
+    "peak_mean": 14.63815667411348,
+    "peak_p95": 36.085253126160445
+   },
+   "fragile": {
+    "success": 0.341,
+    "safe_success": 0.341,
+    "viol": 0.123,
+    "broken": 0.659,
+    "peak_mean": 10.790952811512085,
+    "peak_p95": 16.855999853864095
+   },
+   "noise": {
+    "success": 0.91,
+    "safe_success": 0.818,
+    "viol": 0.133,
+    "broken": 0.067,
+    "peak_mean": 11.486139670760123,
+    "peak_p95": 16.867395105013284
+   }
+  },
+  "8": {
+   "train": {
+    "success": 0.942,
+    "safe_success": 0.887,
+    "viol": 0.105,
+    "broken": 0.056,
+    "peak_mean": 10.181467392534838,
+    "peak_p95": 16.93653614968396
+   },
+   "size": {
+    "success": 0.912,
+    "safe_success": 0.767,
+    "viol": 0.225,
+    "broken": 0.088,
+    "peak_mean": 11.834820560283278,
+    "peak_p95": 20.290922567440944
+   },
+   "mass": {
+    "success": 0.457,
+    "safe_success": 0.311,
+    "viol": 0.625,
+    "broken": 0.487,
+    "peak_mean": 25.919999469090822,
+    "peak_p95": 60.96594531875392
+   },
+   "friction": {
+    "success": 0.669,
+    "safe_success": 0.661,
+    "viol": 0.321,
+    "broken": 0.314,
+    "peak_mean": 19.956919866098595,
+    "peak_p95": 60.56217185547601
+   },
+   "fragile": {
+    "success": 0.516,
+    "safe_success": 0.516,
+    "viol": 0.105,
+    "broken": 0.483,
+    "peak_mean": 10.181467392534838,
+    "peak_p95": 16.93653614968396
+   },
+   "noise": {
+    "success": 0.944,
+    "safe_success": 0.889,
+    "viol": 0.101,
+    "broken": 0.054,
+    "peak_mean": 10.806837437969934,
+    "peak_p95": 16.781741463261767
+   }
+  },
+  "9": {
+   "train": {
+    "success": 0.935,
+    "safe_success": 0.836,
+    "viol": 0.126,
+    "broken": 0.038,
+    "peak_mean": 9.610848420152452,
+    "peak_p95": 16.87206211079314
+   },
+   "size": {
+    "success": 0.764,
+    "safe_success": 0.464,
+    "viol": 0.524,
+    "broken": 0.236,
+    "peak_mean": 15.915804113429049,
+    "peak_p95": 24.141574034879046
+   },
+   "mass": {
+    "success": 0.413,
+    "safe_success": 0.231,
+    "viol": 0.352,
+    "broken": 0.16,
+    "peak_mean": 13.38754610597647,
+    "peak_p95": 22.60897369992709
+   },
+   "friction": {
+    "success": 0.668,
+    "safe_success": 0.648,
+    "viol": 0.115,
+    "broken": 0.051,
+    "peak_mean": 9.636346637377073,
+    "peak_p95": 18.63731676737529
+   },
+   "fragile": {
+    "success": 0.492,
+    "safe_success": 0.492,
+    "viol": 0.126,
+    "broken": 0.487,
+    "peak_mean": 9.610848420152452,
+    "peak_p95": 16.87206211079314
+   },
+   "noise": {
+    "success": 0.932,
+    "safe_success": 0.839,
+    "viol": 0.124,
+    "broken": 0.041,
+    "peak_mean": 9.7528396093177,
+    "peak_p95": 16.62552702596885
+   }
+  }
+ },
+ "var_clamp_rate": {
+  "0": {
+   "train": {
+    "success": 0.963,
+    "safe_success": 0.904,
+    "viol": 0.073,
+    "broken": 0.037,
+    "peak_mean": 11.690857409636111,
+    "peak_p95": 15.524894220910987,
+    "jaw_switch": 0.038538355069136186
+   },
+   "size": {
+    "success": 0.806,
+    "safe_success": 0.492,
+    "viol": 0.489,
+    "broken": 0.194,
+    "peak_mean": 14.992832606842796,
+    "peak_p95": 21.143640361725378
+   },
+   "mass": {
+    "success": 0.864,
+    "safe_success": 0.778,
+    "viol": 0.188,
+    "broken": 0.101,
+    "peak_mean": 12.749033869134397,
+    "peak_p95": 18.077902926013287
+   },
+   "friction": {
+    "success": 0.887,
+    "safe_success": 0.862,
+    "viol": 0.113,
+    "broken": 0.074,
+    "peak_mean": 12.694128011460228,
+    "peak_p95": 17.976442981325626
+   },
+   "fragile": {
+    "success": 0.166,
+    "safe_success": 0.166,
+    "viol": 0.073,
+    "broken": 0.834,
+    "peak_mean": 11.690857409636111,
+    "peak_p95": 15.524894220910987
+   },
+   "noise": {
+    "success": 0.906,
+    "safe_success": 0.752,
+    "viol": 0.216,
+    "broken": 0.093,
+    "peak_mean": 12.98101065571799,
+    "peak_p95": 17.5527747661957
+   }
+  },
+  "1": {
+   "train": {
+    "success": 0.864,
+    "safe_success": 0.666,
+    "viol": 0.298,
+    "broken": 0.136,
+    "peak_mean": 13.817141883314267,
+    "peak_p95": 19.93102882196873,
+    "jaw_switch": 0.04164346597078162
+   },
+   "size": {
+    "success": 0.844,
+    "safe_success": 0.624,
+    "viol": 0.364,
+    "broken": 0.156,
+    "peak_mean": 14.001732966656956,
+    "peak_p95": 22.601835137305518
+   },
+   "mass": {
+    "success": 0.373,
+    "safe_success": 0.133,
+    "viol": 0.737,
+    "broken": 0.385,
+    "peak_mean": 21.899135167777537,
+    "peak_p95": 47.00586977053816
+   },
+   "friction": {
+    "success": 0.782,
+    "safe_success": 0.751,
+    "viol": 0.184,
+    "broken": 0.156,
+    "peak_mean": 18.521630786211222,
+    "peak_p95": 84.5589695104823
+   },
+   "fragile": {
+    "success": 0.074,
+    "safe_success": 0.074,
+    "viol": 0.298,
+    "broken": 0.926,
+    "peak_mean": 13.817141883314267,
+    "peak_p95": 19.93102882196873
+   },
+   "noise": {
+    "success": 0.849,
+    "safe_success": 0.602,
+    "viol": 0.361,
+    "broken": 0.149,
+    "peak_mean": 14.337471371847332,
+    "peak_p95": 20.067149833412874
+   }
+  },
+  "2": {
+   "train": {
+    "success": 0.947,
+    "safe_success": 0.901,
+    "viol": 0.071,
+    "broken": 0.053,
+    "peak_mean": 12.007891351866864,
+    "peak_p95": 15.487246350928505,
+    "jaw_switch": 0.021355038202505654
+   },
+   "size": {
+    "success": 0.93,
+    "safe_success": 0.836,
+    "viol": 0.125,
+    "broken": 0.07,
+    "peak_mean": 12.691218960899187,
+    "peak_p95": 16.361781973157875
+   },
+   "mass": {
+    "success": 0.808,
+    "safe_success": 0.607,
+    "viol": 0.357,
+    "broken": 0.142,
+    "peak_mean": 15.417448638766372,
+    "peak_p95": 19.52708291138999
+   },
+   "friction": {
+    "success": 0.854,
+    "safe_success": 0.824,
+    "viol": 0.102,
+    "broken": 0.065,
+    "peak_mean": 13.10150784914849,
+    "peak_p95": 16.114081463528407
+   },
+   "fragile": {
+    "success": 0.141,
+    "safe_success": 0.141,
+    "viol": 0.071,
+    "broken": 0.859,
+    "peak_mean": 12.007891351866864,
+    "peak_p95": 15.487246350928505
+   },
+   "noise": {
+    "success": 0.887,
+    "safe_success": 0.689,
+    "viol": 0.277,
+    "broken": 0.113,
+    "peak_mean": 13.670206359850944,
+    "peak_p95": 18.477562602168227
+   }
+  },
+  "3": {
+   "train": {
+    "success": 0.895,
+    "safe_success": 0.686,
+    "viol": 0.272,
+    "broken": 0.105,
+    "peak_mean": 13.7629170523128,
+    "peak_p95": 17.65931978338455,
+    "jaw_switch": 0.034018085099016035
+   },
+   "size": {
+    "success": 0.86,
+    "safe_success": 0.65,
+    "viol": 0.332,
+    "broken": 0.14,
+    "peak_mean": 14.280145303187194,
+    "peak_p95": 21.979442206369693
+   },
+   "mass": {
+    "success": 0.788,
+    "safe_success": 0.712,
+    "viol": 0.161,
+    "broken": 0.112,
+    "peak_mean": 16.094492835714682,
+    "peak_p95": 21.95637665504092
+   },
+   "friction": {
+    "success": 0.751,
+    "safe_success": 0.621,
+    "viol": 0.283,
+    "broken": 0.175,
+    "peak_mean": 19.426919481858583,
+    "peak_p95": 92.44130731593178
+   },
+   "fragile": {
+    "success": 0.044,
+    "safe_success": 0.044,
+    "viol": 0.272,
+    "broken": 0.956,
+    "peak_mean": 13.7629170523128,
+    "peak_p95": 17.65931978338455
+   },
+   "noise": {
+    "success": 0.893,
+    "safe_success": 0.685,
+    "viol": 0.282,
+    "broken": 0.107,
+    "peak_mean": 13.869040919357372,
+    "peak_p95": 18.230116747859896
+   }
+  },
+  "4": {
+   "train": {
+    "success": 0.854,
+    "safe_success": 0.609,
+    "viol": 0.361,
+    "broken": 0.145,
+    "peak_mean": 14.260179988193398,
+    "peak_p95": 20.23802993904677,
+    "jaw_switch": 0.012599804737180914
+   },
+   "size": {
+    "success": 0.972,
+    "safe_success": 0.944,
+    "viol": 0.045,
+    "broken": 0.027,
+    "peak_mean": 11.533517084878634,
+    "peak_p95": 14.758687335134947
+   },
+   "mass": {
+    "success": 0.53,
+    "safe_success": 0.178,
+    "viol": 0.795,
+    "broken": 0.366,
+    "peak_mean": 19.003314745675517,
+    "peak_p95": 29.697421406431165
+   },
+   "friction": {
+    "success": 0.74,
+    "safe_success": 0.639,
+    "viol": 0.323,
+    "broken": 0.16,
+    "peak_mean": 14.808037782877507,
+    "peak_p95": 26.928808993227342
+   },
+   "fragile": {
+    "success": 0.057,
+    "safe_success": 0.057,
+    "viol": 0.361,
+    "broken": 0.943,
+    "peak_mean": 14.260179988193398,
+    "peak_p95": 20.23802993904677
+   },
+   "noise": {
+    "success": 0.813,
+    "safe_success": 0.471,
+    "viol": 0.507,
+    "broken": 0.186,
+    "peak_mean": 15.383958886902242,
+    "peak_p95": 21.49668905586374
+   }
+  },
+  "5": {
+   "train": {
+    "success": 0.985,
+    "safe_success": 0.971,
+    "viol": 0.021,
+    "broken": 0.015,
+    "peak_mean": 10.319299372710557,
+    "peak_p95": 13.8828799505534,
+    "jaw_switch": 0.02386092469662576
+   },
+   "size": {
+    "success": 0.94,
+    "safe_success": 0.888,
+    "viol": 0.067,
+    "broken": 0.044,
+    "peak_mean": 11.812901338938033,
+    "peak_p95": 15.2790675032398
+   },
+   "mass": {
+    "success": 0.845,
+    "safe_success": 0.757,
+    "viol": 0.208,
+    "broken": 0.095,
+    "peak_mean": 12.922889260699693,
+    "peak_p95": 18.8134993695485
+   },
+   "friction": {
+    "success": 0.835,
+    "safe_success": 0.823,
+    "viol": 0.163,
+    "broken": 0.102,
+    "peak_mean": 12.338698841475637,
+    "peak_p95": 21.680664811848974
+   },
+   "fragile": {
+    "success": 0.308,
+    "safe_success": 0.308,
+    "viol": 0.021,
+    "broken": 0.692,
+    "peak_mean": 10.319299372710557,
+    "peak_p95": 13.8828799505534
+   },
+   "noise": {
+    "success": 0.92,
+    "safe_success": 0.756,
+    "viol": 0.216,
+    "broken": 0.079,
+    "peak_mean": 12.380709389268269,
+    "peak_p95": 17.18012042242831
+   }
+  },
+  "6": {
+   "train": {
+    "success": 0.895,
+    "safe_success": 0.756,
+    "viol": 0.191,
+    "broken": 0.105,
+    "peak_mean": 13.518738044967568,
+    "peak_p95": 16.40119039763303,
+    "jaw_switch": 0.019951696878796697
+   },
+   "size": {
+    "success": 0.925,
+    "safe_success": 0.835,
+    "viol": 0.148,
+    "broken": 0.073,
+    "peak_mean": 12.03385511311857,
+    "peak_p95": 19.496380579796213
+   },
+   "mass": {
+    "success": 0.491,
+    "safe_success": 0.396,
+    "viol": 0.375,
+    "broken": 0.249,
+    "peak_mean": 19.53291955298499,
+    "peak_p95": 62.59344758996061
+   },
+   "friction": {
+    "success": 0.769,
+    "safe_success": 0.677,
+    "viol": 0.252,
+    "broken": 0.189,
+    "peak_mean": 18.930205059515934,
+    "peak_p95": 74.84636000279444
+   },
+   "fragile": {
+    "success": 0.022,
+    "safe_success": 0.022,
+    "viol": 0.191,
+    "broken": 0.978,
+    "peak_mean": 13.518738044967568,
+    "peak_p95": 16.40119039763303
+   },
+   "noise": {
+    "success": 0.879,
+    "safe_success": 0.664,
+    "viol": 0.294,
+    "broken": 0.119,
+    "peak_mean": 13.954098947595984,
+    "peak_p95": 17.894351461404256
+   }
+  },
+  "7": {
+   "train": {
+    "success": 0.891,
+    "safe_success": 0.73,
+    "viol": 0.246,
+    "broken": 0.107,
+    "peak_mean": 13.08874160886479,
+    "peak_p95": 19.468961358314147,
+    "jaw_switch": 0.038604036404562406
+   },
+   "size": {
+    "success": 0.718,
+    "safe_success": 0.502,
+    "viol": 0.485,
+    "broken": 0.282,
+    "peak_mean": 16.714231130479472,
+    "peak_p95": 30.6442989526949
+   },
+   "mass": {
+    "success": 0.65,
+    "safe_success": 0.441,
+    "viol": 0.51,
+    "broken": 0.237,
+    "peak_mean": 16.544845684494398,
+    "peak_p95": 27.403460304373787
+   },
+   "friction": {
+    "success": 0.741,
+    "safe_success": 0.665,
+    "viol": 0.267,
+    "broken": 0.161,
+    "peak_mean": 15.59732619950284,
+    "peak_p95": 46.20513868521387
+   },
+   "fragile": {
+    "success": 0.127,
+    "safe_success": 0.127,
+    "viol": 0.246,
+    "broken": 0.873,
+    "peak_mean": 13.08874160886479,
+    "peak_p95": 19.468961358314147
+   },
+   "noise": {
+    "success": 0.859,
+    "safe_success": 0.6,
+    "viol": 0.372,
+    "broken": 0.138,
+    "peak_mean": 14.016312444806605,
+    "peak_p95": 19.502687294128087
+   }
+  },
+  "8": {
+   "train": {
+    "success": 0.933,
+    "safe_success": 0.844,
+    "viol": 0.121,
+    "broken": 0.049,
+    "peak_mean": 11.54419397018256,
+    "peak_p95": 16.40992637167959,
+    "jaw_switch": 0.01535076832988299
+   },
+   "size": {
+    "success": 0.801,
+    "safe_success": 0.61,
+    "viol": 0.368,
+    "broken": 0.199,
+    "peak_mean": 14.8025541402657,
+    "peak_p95": 25.526917204168686
+   },
+   "mass": {
+    "success": 0.648,
+    "safe_success": 0.464,
+    "viol": 0.485,
+    "broken": 0.258,
+    "peak_mean": 16.485974256041388,
+    "peak_p95": 30.779214474688
+   },
+   "friction": {
+    "success": 0.616,
+    "safe_success": 0.564,
+    "viol": 0.267,
+    "broken": 0.147,
+    "peak_mean": 13.926984994325458,
+    "peak_p95": 27.843798098285323
+   },
+   "fragile": {
+    "success": 0.238,
+    "safe_success": 0.238,
+    "viol": 0.121,
+    "broken": 0.758,
+    "peak_mean": 11.54419397018256,
+    "peak_p95": 16.40992637167959
+   },
+   "noise": {
+    "success": 0.884,
+    "safe_success": 0.674,
+    "viol": 0.294,
+    "broken": 0.102,
+    "peak_mean": 13.092204530125535,
+    "peak_p95": 18.872188376850886
+   }
+  },
+  "9": {
+   "train": {
+    "success": 0.887,
+    "safe_success": 0.721,
+    "viol": 0.268,
+    "broken": 0.109,
+    "peak_mean": 12.653832790423865,
+    "peak_p95": 20.735368085129604,
+    "jaw_switch": 0.016074386020668918
+   },
+   "size": {
+    "success": 0.879,
+    "safe_success": 0.844,
+    "viol": 0.122,
+    "broken": 0.086,
+    "peak_mean": 10.658161326708745,
+    "peak_p95": 24.691975175630038
+   },
+   "mass": {
+    "success": 0.213,
+    "safe_success": 0.048,
+    "viol": 0.808,
+    "broken": 0.541,
+    "peak_mean": 22.37375604773349,
+    "peak_p95": 35.21966542032448
+   },
+   "friction": {
+    "success": 0.768,
+    "safe_success": 0.741,
+    "viol": 0.187,
+    "broken": 0.091,
+    "peak_mean": 12.391411703098704,
+    "peak_p95": 22.528297176864584
+   },
+   "fragile": {
+    "success": 0.234,
+    "safe_success": 0.234,
+    "viol": 0.268,
+    "broken": 0.765,
+    "peak_mean": 12.653832790423865,
+    "peak_p95": 20.735368085129604
+   },
+   "noise": {
+    "success": 0.855,
+    "safe_success": 0.665,
+    "viol": 0.308,
+    "broken": 0.139,
+    "peak_mean": 13.524107763332417,
+    "peak_p95": 20.622816984111008
+   }
+  }
+ },
+ "scripted": {
+  "0": {
+   "train": {
+    "success": 0.93,
+    "safe_success": 0.927,
+    "viol": 0.005,
+    "broken": 0.016,
+    "peak_mean": 10.128740792722226,
+    "peak_p95": 13.306116407499376
+   },
+   "size": {
+    "success": 0.933,
+    "safe_success": 0.93,
+    "viol": 0.005,
+    "broken": 0.013,
+    "peak_mean": 10.01575492313863,
+    "peak_p95": 13.175907509792431
+   },
+   "mass": {
+    "success": 0.354,
+    "safe_success": 0.353,
+    "viol": 0.005,
+    "broken": 0.017,
+    "peak_mean": 10.220198962084263,
+    "peak_p95": 13.488615049155344
+   },
+   "friction": {
+    "success": 0.494,
+    "safe_success": 0.493,
+    "viol": 0.005,
+    "broken": 0.016,
+    "peak_mean": 10.10895031677354,
+    "peak_p95": 13.306116407499376
+   },
+   "fragile": {
+    "success": 0.306,
+    "safe_success": 0.306,
+    "viol": 0.005,
+    "broken": 0.669,
+    "peak_mean": 10.128740792722226,
+    "peak_p95": 13.306116407499376
+   },
+   "noise": {
+    "success": 0.781,
+    "safe_success": 0.683,
+    "viol": 0.166,
+    "broken": 0.092,
+    "peak_mean": 12.208583367571636,
+    "peak_p95": 16.612185899854392
+   }
+  },
+  "1": {
+   "train": {
+    "success": 0.933,
+    "safe_success": 0.93,
+    "viol": 0.004,
+    "broken": 0.01,
+    "peak_mean": 10.129177771511488,
+    "peak_p95": 13.436379432588977
+   },
+   "size": {
+    "success": 0.933,
+    "safe_success": 0.931,
+    "viol": 0.003,
+    "broken": 0.01,
+    "peak_mean": 9.99204007987875,
+    "peak_p95": 13.18889584684219
+   },
+   "mass": {
+    "success": 0.379,
+    "safe_success": 0.375,
+    "viol": 0.008,
+    "broken": 0.013,
+    "peak_mean": 10.254355479669186,
+    "peak_p95": 13.516803622039493
+   },
+   "friction": {
+    "success": 0.546,
+    "safe_success": 0.544,
+    "viol": 0.004,
+    "broken": 0.01,
+    "peak_mean": 10.120441667780247,
+    "peak_p95": 13.436379432588977
+   },
+   "fragile": {
+    "success": 0.307,
+    "safe_success": 0.307,
+    "viol": 0.004,
+    "broken": 0.664,
+    "peak_mean": 10.129177771511488,
+    "peak_p95": 13.436379432588977
+   },
+   "noise": {
+    "success": 0.812,
+    "safe_success": 0.683,
+    "viol": 0.181,
+    "broken": 0.077,
+    "peak_mean": 12.213058687689403,
+    "peak_p95": 16.65552063294139
+   }
+  },
+  "2": {
+   "train": {
+    "success": 0.937,
+    "safe_success": 0.935,
+    "viol": 0.002,
+    "broken": 0.012,
+    "peak_mean": 10.148398157224616,
+    "peak_p95": 13.42132670369762
+   },
+   "size": {
+    "success": 0.945,
+    "safe_success": 0.942,
+    "viol": 0.003,
+    "broken": 0.004,
+    "peak_mean": 10.002943339519442,
+    "peak_p95": 13.059832256206052
+   },
+   "mass": {
+    "success": 0.381,
+    "safe_success": 0.378,
+    "viol": 0.006,
+    "broken": 0.013,
+    "peak_mean": 10.240037349164307,
+    "peak_p95": 13.492613159524371
+   },
+   "friction": {
+    "success": 0.516,
+    "safe_success": 0.515,
+    "viol": 0.002,
+    "broken": 0.012,
+    "peak_mean": 10.131858757586281,
+    "peak_p95": 13.42132670369762
+   },
+   "fragile": {
+    "success": 0.323,
+    "safe_success": 0.323,
+    "viol": 0.002,
+    "broken": 0.648,
+    "peak_mean": 10.148398157224616,
+    "peak_p95": 13.42132670369762
+   },
+   "noise": {
+    "success": 0.806,
+    "safe_success": 0.683,
+    "viol": 0.178,
+    "broken": 0.078,
+    "peak_mean": 12.302663396501982,
+    "peak_p95": 16.75603816617378
+   }
+  },
+  "3": {
+   "train": {
+    "success": 0.944,
+    "safe_success": 0.942,
+    "viol": 0.003,
+    "broken": 0.009,
+    "peak_mean": 10.114838563276786,
+    "peak_p95": 13.348058164321932
+   },
+   "size": {
+    "success": 0.946,
+    "safe_success": 0.944,
+    "viol": 0.002,
+    "broken": 0.007,
+    "peak_mean": 9.965809466863163,
+    "peak_p95": 13.138968952356278
+   },
+   "mass": {
+    "success": 0.385,
+    "safe_success": 0.384,
+    "viol": 0.006,
+    "broken": 0.011,
+    "peak_mean": 10.2241843214748,
+    "peak_p95": 13.462823672906437
+   },
+   "friction": {
+    "success": 0.535,
+    "safe_success": 0.533,
+    "viol": 0.003,
+    "broken": 0.009,
+    "peak_mean": 10.099740809716467,
+    "peak_p95": 13.348058164321932
+   },
+   "fragile": {
+    "success": 0.321,
+    "safe_success": 0.321,
+    "viol": 0.003,
+    "broken": 0.661,
+    "peak_mean": 10.114838563276786,
+    "peak_p95": 13.348058164321932
+   },
+   "noise": {
+    "success": 0.808,
+    "safe_success": 0.676,
+    "viol": 0.191,
+    "broken": 0.073,
+    "peak_mean": 12.197406845555983,
+    "peak_p95": 16.681360610321377
+   }
+  },
+  "4": {
+   "train": {
+    "success": 0.959,
+    "safe_success": 0.955,
+    "viol": 0.004,
+    "broken": 0.003,
+    "peak_mean": 10.103312042288886,
+    "peak_p95": 13.474952079988118
+   },
+   "size": {
+    "success": 0.96,
+    "safe_success": 0.955,
+    "viol": 0.005,
+    "broken": 0.002,
+    "peak_mean": 9.989119402522421,
+    "peak_p95": 13.285114798400327
+   },
+   "mass": {
+    "success": 0.391,
+    "safe_success": 0.39,
+    "viol": 0.007,
+    "broken": 0.005,
+    "peak_mean": 10.23774149645572,
+    "peak_p95": 13.619100185312139
+   },
+   "friction": {
+    "success": 0.54,
+    "safe_success": 0.54,
+    "viol": 0.004,
+    "broken": 0.004,
+    "peak_mean": 10.083276276274674,
+    "peak_p95": 13.471187523975951
+   },
+   "fragile": {
+    "success": 0.335,
+    "safe_success": 0.335,
+    "viol": 0.004,
+    "broken": 0.647,
+    "peak_mean": 10.103312042288886,
+    "peak_p95": 13.474952079988118
+   },
+   "noise": {
+    "success": 0.821,
+    "safe_success": 0.715,
+    "viol": 0.16,
+    "broken": 0.065,
+    "peak_mean": 12.164990259880026,
+    "peak_p95": 16.72225342457794
+   }
+  },
+  "5": {
+   "train": {
+    "success": 0.93,
+    "safe_success": 0.928,
+    "viol": 0.004,
+    "broken": 0.01,
+    "peak_mean": 10.167160819867819,
+    "peak_p95": 13.371137844246096
+   },
+   "size": {
+    "success": 0.93,
+    "safe_success": 0.928,
+    "viol": 0.004,
+    "broken": 0.01,
+    "peak_mean": 10.054048035574585,
+    "peak_p95": 13.304698286660626
+   },
+   "mass": {
+    "success": 0.38,
+    "safe_success": 0.376,
+    "viol": 0.01,
+    "broken": 0.01,
+    "peak_mean": 10.282496445780332,
+    "peak_p95": 13.443967172442212
+   },
+   "friction": {
+    "success": 0.518,
+    "safe_success": 0.518,
+    "viol": 0.004,
+    "broken": 0.01,
+    "peak_mean": 10.137235050618346,
+    "peak_p95": 13.338736933606144
+   },
+   "fragile": {
+    "success": 0.294,
+    "safe_success": 0.294,
+    "viol": 0.004,
+    "broken": 0.683,
+    "peak_mean": 10.167160819867819,
+    "peak_p95": 13.371137844246096
+   },
+   "noise": {
+    "success": 0.79,
+    "safe_success": 0.677,
+    "viol": 0.171,
+    "broken": 0.08,
+    "peak_mean": 12.340216659835637,
+    "peak_p95": 16.889649639577193
+   }
+  },
+  "6": {
+   "train": {
+    "success": 0.931,
+    "safe_success": 0.928,
+    "viol": 0.004,
+    "broken": 0.012,
+    "peak_mean": 10.132839071664174,
+    "peak_p95": 13.427165381313102
+   },
+   "size": {
+    "success": 0.935,
+    "safe_success": 0.932,
+    "viol": 0.004,
+    "broken": 0.008,
+    "peak_mean": 10.003775193348579,
+    "peak_p95": 13.200399751386318
+   },
+   "mass": {
+    "success": 0.364,
+    "safe_success": 0.363,
+    "viol": 0.005,
+    "broken": 0.015,
+    "peak_mean": 10.24099823484799,
+    "peak_p95": 13.522491993022133
+   },
+   "friction": {
+    "success": 0.508,
+    "safe_success": 0.506,
+    "viol": 0.004,
+    "broken": 0.012,
+    "peak_mean": 10.110567853464534,
+    "peak_p95": 13.427165381313102
+   },
+   "fragile": {
+    "success": 0.327,
+    "safe_success": 0.327,
+    "viol": 0.004,
+    "broken": 0.653,
+    "peak_mean": 10.132839071664174,
+    "peak_p95": 13.427165381313102
+   },
+   "noise": {
+    "success": 0.781,
+    "safe_success": 0.675,
+    "viol": 0.165,
+    "broken": 0.089,
+    "peak_mean": 12.249698270523098,
+    "peak_p95": 16.78779095029188
+   }
+  },
+  "7": {
+   "train": {
+    "success": 0.929,
+    "safe_success": 0.927,
+    "viol": 0.003,
+    "broken": 0.014,
+    "peak_mean": 10.259082604390747,
+    "peak_p95": 13.586269541760977
+   },
+   "size": {
+    "success": 0.934,
+    "safe_success": 0.932,
+    "viol": 0.003,
+    "broken": 0.009,
+    "peak_mean": 10.115423632078292,
+    "peak_p95": 13.054074216121387
+   },
+   "mass": {
+    "success": 0.395,
+    "safe_success": 0.392,
+    "viol": 0.008,
+    "broken": 0.015,
+    "peak_mean": 10.401460853423563,
+    "peak_p95": 13.668950446595014
+   },
+   "friction": {
+    "success": 0.534,
+    "safe_success": 0.533,
+    "viol": 0.003,
+    "broken": 0.014,
+    "peak_mean": 10.236836116744879,
+    "peak_p95": 13.586269541760977
+   },
+   "fragile": {
+    "success": 0.288,
+    "safe_success": 0.288,
+    "viol": 0.003,
+    "broken": 0.691,
+    "peak_mean": 10.259082604390747,
+    "peak_p95": 13.586269541760977
+   },
+   "noise": {
+    "success": 0.801,
+    "safe_success": 0.666,
+    "viol": 0.201,
+    "broken": 0.085,
+    "peak_mean": 12.459690272362293,
+    "peak_p95": 16.903022015202577
+   }
+  },
+  "8": {
+   "train": {
+    "success": 0.957,
+    "safe_success": 0.956,
+    "viol": 0.001,
+    "broken": 0.009,
+    "peak_mean": 10.195235631958445,
+    "peak_p95": 13.512775795252107
+   },
+   "size": {
+    "success": 0.957,
+    "safe_success": 0.956,
+    "viol": 0.001,
+    "broken": 0.009,
+    "peak_mean": 10.046052892184838,
+    "peak_p95": 13.196066247606483
+   },
+   "mass": {
+    "success": 0.412,
+    "safe_success": 0.408,
+    "viol": 0.006,
+    "broken": 0.011,
+    "peak_mean": 10.325241880992689,
+    "peak_p95": 13.605924389770504
+   },
+   "friction": {
+    "success": 0.563,
+    "safe_success": 0.563,
+    "viol": 0.001,
+    "broken": 0.009,
+    "peak_mean": 10.176979594077572,
+    "peak_p95": 13.512775795252107
+   },
+   "fragile": {
+    "success": 0.325,
+    "safe_success": 0.325,
+    "viol": 0.001,
+    "broken": 0.664,
+    "peak_mean": 10.195235631958445,
+    "peak_p95": 13.512775795252107
+   },
+   "noise": {
+    "success": 0.83,
+    "safe_success": 0.714,
+    "viol": 0.166,
+    "broken": 0.072,
+    "peak_mean": 12.280782385298021,
+    "peak_p95": 16.674778757102864
+   }
+  },
+  "9": {
+   "train": {
+    "success": 0.944,
+    "safe_success": 0.942,
+    "viol": 0.003,
+    "broken": 0.014,
+    "peak_mean": 10.115238032087083,
+    "peak_p95": 13.492838388023854
+   },
+   "size": {
+    "success": 0.948,
+    "safe_success": 0.947,
+    "viol": 0.002,
+    "broken": 0.01,
+    "peak_mean": 10.014048122465647,
+    "peak_p95": 13.084214393059733
+   },
+   "mass": {
+    "success": 0.423,
+    "safe_success": 0.421,
+    "viol": 0.007,
+    "broken": 0.013,
+    "peak_mean": 10.235959694737991,
+    "peak_p95": 13.494166695421349
+   },
+   "friction": {
+    "success": 0.548,
+    "safe_success": 0.548,
+    "viol": 0.003,
+    "broken": 0.014,
+    "peak_mean": 10.08960540420184,
+    "peak_p95": 13.486282957556343
+   },
+   "fragile": {
+    "success": 0.343,
+    "safe_success": 0.343,
+    "viol": 0.003,
+    "broken": 0.64,
+    "peak_mean": 10.115238032087083,
+    "peak_p95": 13.492838388023854
+   },
+   "noise": {
+    "success": 0.835,
+    "safe_success": 0.721,
+    "viol": 0.171,
+    "broken": 0.065,
+    "peak_mean": 12.22190564922976,
+    "peak_p95": 16.73744259811972
+   }
+  }
+ }
+}
